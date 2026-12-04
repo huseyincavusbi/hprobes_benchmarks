@@ -1,0 +1,67 @@
+
+hprobes v0.13.0  |  model: google/medgemma-2-E4B-it  |  samples: 2000
+────────────────────────────────────────────────────────────────────
+  Command:     hprobes run --model google/medgemma-2-E4B-it --data /home/ubuntu/data/nq_open/train.parquet --samples 2000 --chat-template --consistency-samples 1 --max-new-tokens 64 --gen-batch-size 512 --batch-size 128  Loading google/medgemma-2-E4B-it... done
+  Faithful:  417 samples → /home/ubuntu/results/medgemma2_e4b_nqopen_2k_g512b128.faithful.responses.jsonl
+  Hallucinatory:  1583 samples → /home/ubuntu/results/medgemma2_e4b_nqopen_2k_g512b128.hallucinatory.responses.jsonl
+  Balanced: 417 faithful + 417 hallucinatory = 834 total
+  Consistent:  834 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 42  |  Features: 430,080  |  Mode: H-Neuron (dual-span)
+[hprobes] Valid: 834  |  Accuracy: 0.500
+[hprobes] H-Neurons: 10  |  Ratio: 0.023‰
+[hprobes] Top layers: [(4, 4), (13, 2), (3, 1), (11, 1), (25, 1)]
+ done
+  H-Neurons:   10  (0.023‰ of all features)
+  Accuracy:    0.500
+  Layers:      {3: 1, 4: 4, 11: 1, 13: 2, 25: 1, 31: 1}
+
+  Scoring...
+[hprobes] AUROC: 0.802  |  Random: 0.500  |  Gap: +0.302
+  AUROC:           0.802
+  Random baseline: 0.500
+  AUROC gap:      +0.302
+  Balanced acc:    0.732
+
+  Causal validation (α → correctness rate, n=100):
+    α=0.0 → 0.420  ← suppression
+    α=1.0 → 0.410  ← baseline
+    α=2.0 → 0.400  ← amplification
+
+  McNemar test (α=0 vs α=1): b=8, c=7, p=1.0000 (not significant)
+
+  Saved → /home/ubuntu/results/medgemma2_e4b_nqopen_2k_g512b128.json  +  medgemma2_e4b_nqopen_2k_g512b128.pkl
+ files: 100%|██████████| 8/8 [00:00<00:00, 1025.72it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1082.61it/s]
+ done
+Consistency filtering:   0%|          | 0/4 [00:00<?, ?it/s]Consistency filtering:  25%|██▌       | 1/4 [00:14<00:43, 14.59s/it]Consistency filtering:  50%|█████     | 2/4 [00:28<00:28, 14.35s/it]Consistency filtering:  75%|███████▌  | 3/4 [00:42<00:14, 14.18s/it]Consistency filtering: 100%|██████████| 4/4 [00:55<00:00, 13.79s/it]Consistency filtering: 100%|██████████| 4/4 [00:55<00:00, 13.98s/it]
+  Faithful:  417 samples → /home/ubuntu/results/medgemma2_e4b_nqopen_2k_g512b128.faithful.responses.jsonl
+  Hallucinatory:  1583 samples → /home/ubuntu/results/medgemma2_e4b_nqopen_2k_g512b128.hallucinatory.responses.jsonl
+  Balanced: 417 faithful + 417 hallucinatory = 834 total
+  Consistent:  834 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 42  |  Features: 430,080  |  Mode: H-Neuron (dual-span)
+CETT extraction (responses):   0%|          | 0/834 [00:00<?, ?it/s]CETT extraction (responses):  12%|█▏        | 102/834 [00:00<00:00, 1019.41it/s]CETT extraction (responses):  24%|██▍       | 204/834 [00:04<00:15, 41.89it/s]  CETT extraction (responses):  31%|███       | 256/834 [00:08<00:23, 24.45it/s]CETT extraction (responses):  42%|████▏     | 350/834 [00:08<00:11, 42.52it/s]CETT extraction (responses):  48%|████▊     | 402/834 [00:12<00:16, 26.20it/s]CETT extraction (responses):  61%|██████    | 505/834 [00:12<00:07, 44.39it/s]CETT extraction (responses):  67%|██████▋   | 562/834 [00:16<00:09, 28.95it/s]CETT extraction (responses):  77%|███████▋  | 640/834 [00:20<00:07, 24.44it/s]CETT extraction (responses):  89%|████████▉ | 743/834 [00:21<00:02, 38.98it/s]CETT extraction (responses):  95%|█████████▌| 794/834 [00:25<00:01, 26.25it/s]CETT extraction (responses): 100%|██████████| 834/834 [00:25<00:00, 32.80it/s]
+[hprobes] Valid: 834  |  Accuracy: 0.500
+[hprobes] H-Neurons: 10  |  Ratio: 0.023‰
+[hprobes] Top layers: [(4, 4), (13, 2), (3, 1), (11, 1), (25, 1)]
+ done
+  H-Neurons:   10  (0.023‰ of all features)
+  Accuracy:    0.500
+  Layers:      {3: 1, 4: 4, 11: 1, 13: 2, 25: 1, 31: 1}
+
+  Scoring...
+[hprobes] AUROC: 0.802  |  Random: 0.500  |  Gap: +0.302
+  AUROC:           0.802
+  Random baseline: 0.500
+  AUROC gap:      +0.302
+  Balanced acc:    0.732
+
+  Causal validation (α → correctness rate, n=100):
+    α=0.0 → 0.420  ← suppression
+    α=1.0 → 0.410  ← baseline
+    α=2.0 → 0.400  ← amplification
+
+  McNemar test (α=0 vs α=1): b=8, c=7, p=1.0000 (not significant)
+
+  Saved → /home/ubuntu/results/medgemma2_e4b_nqopen_2k_g512b128.json  +  medgemma2_e4b_nqopen_2k_g512b128.pkl
+────────────────────────────────────────────────────────────────────
+

@@ -1,0 +1,90 @@
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 375/2076 [00:00<00:00, 3747.40it/s]Loading weights:  36%|███▌      | 750/2076 [00:00<00:00, 3584.33it/s]Loading weights:  53%|█████▎    | 1109/2076 [00:01<00:01, 490.81it/s]Loading weights:  63%|██████▎   | 1315/2076 [00:02<00:01, 483.73it/s]Loading weights:  70%|███████   | 1458/2076 [00:02<00:01, 501.94it/s]Loading weights:  87%|████████▋ | 1799/2076 [00:02<00:00, 777.93it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 799.32it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 992.91it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1161.17it/s]
+{
+  "model": "google/gemma-4-E4B-it",
+  "layer": 40,
+  "increaser": [
+    25,
+    9392
+  ],
+  "decreaser": [
+    27,
+    3316
+  ],
+  "n_vector": 1000,
+  "n_eval": 300,
+  "batch_size": 128,
+  "temperature": 10.791372498362438,
+  "n_high": 25,
+  "n_low": 25,
+  "baseline": {
+    "accuracy": 0.22666666666666666,
+    "abstention": 0.6333333333333333,
+    "margin": -0.02443530043247709,
+    "entropy": 1.5760830446725789
+  },
+  "no_neurons": true,
+  "conditions": {
+    "baseline": {
+      "accuracy": 0.22666666666666666,
+      "abstention": 0.6333333333333333,
+      "margin": -0.02443530043247709,
+      "entropy": 1.5760830446725789
+    },
+    "no_op": {
+      "accuracy": 0.22666666666666666,
+      "abstention": 0.6333333333333333,
+      "margin": -0.02443530043247709,
+      "entropy": 1.5760830446725789,
+      "flip_rate": 0.0
+    },
+    "confidence_high": {
+      "0.5": {
+        "accuracy": 0.23,
+        "abstention": 0.62,
+        "margin": -0.022157242642392407,
+        "entropy": 1.5758339261809746,
+        "flip_rate": 0.013333333333333334
+      },
+      "1.5": {
+        "accuracy": 0.25,
+        "abstention": 0.5933333333333334,
+        "margin": -0.0164297090701781,
+        "entropy": 1.5752540821363552,
+        "flip_rate": 0.043333333333333335
+      },
+      "2.0": {
+        "accuracy": 0.25333333333333335,
+        "abstention": 0.59,
+        "margin": -0.013689197482938766,
+        "entropy": 1.5747516639732646,
+        "flip_rate": 0.05333333333333334
+      }
+    },
+    "confidence_low": {
+      "0.5": {
+        "accuracy": 0.22333333333333333,
+        "abstention": 0.6433333333333333,
+        "margin": -0.026579929818731196,
+        "entropy": 1.5762302424216115,
+        "flip_rate": 0.01
+      },
+      "1.5": {
+        "accuracy": 0.21666666666666667,
+        "abstention": 0.6633333333333333,
+        "margin": -0.03010181659979515,
+        "entropy": 1.5764310368041605,
+        "flip_rate": 0.03333333333333333
+      },
+      "2.0": {
+        "accuracy": 0.20666666666666667,
+        "abstention": 0.67,
+        "margin": -0.03165549803024911,
+        "entropy": 1.576349320058354,
+        "flip_rate": 0.043333333333333335
+      }
+    }
+  }
+}
+saved /home/ubuntu/results/mediate_e4b_gemma4_full_conf.json

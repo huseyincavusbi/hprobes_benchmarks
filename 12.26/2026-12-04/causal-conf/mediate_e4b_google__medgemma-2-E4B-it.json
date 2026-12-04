@@ -1,0 +1,103 @@
+{
+  "model": "google/medgemma-2-E4B-it",
+  "layer": 40,
+  "increaser": [
+    25,
+    9392
+  ],
+  "decreaser": [
+    27,
+    3316
+  ],
+  "n_vector": 100,
+  "n_eval": 20,
+  "batch_size": 128,
+  "temperature": 4.896281203359023,
+  "n_high": 10,
+  "n_low": 10,
+  "baseline": {
+    "accuracy": 0.2,
+    "abstention": 0.2,
+    "margin": 0.06682384383003488,
+    "entropy": 1.5710244630708812
+  },
+  "conditions": {
+    "baseline": {
+      "accuracy": 0.2,
+      "abstention": 0.2,
+      "margin": 0.06682384383003488,
+      "entropy": 1.5710244630708812
+    },
+    "no_op": {
+      "accuracy": 0.2,
+      "abstention": 0.2,
+      "margin": 0.06682384383003488,
+      "entropy": 1.5710244630708812,
+      "flip_rate": 0.0
+    },
+    "confidence_high": {
+      "0.5": {
+        "accuracy": 0.2,
+        "abstention": 0.15,
+        "margin": 0.07220294928158692,
+        "entropy": 1.5720510595392712,
+        "flip_rate": 0.05
+      },
+      "2.0": {
+        "accuracy": 0.2,
+        "abstention": 0.1,
+        "margin": 0.08889777646299785,
+        "entropy": 1.5735431173665089,
+        "flip_rate": 0.1
+      }
+    },
+    "confidence_low": {
+      "0.5": {
+        "accuracy": 0.2,
+        "abstention": 0.2,
+        "margin": 0.06103499875294651,
+        "entropy": 1.5694865852358255,
+        "flip_rate": 0.0
+      },
+      "2.0": {
+        "accuracy": 0.15,
+        "abstention": 0.3,
+        "margin": 0.041251174491967614,
+        "entropy": 1.566268753440371,
+        "flip_rate": 0.15
+      }
+    },
+    "neuron_increaser": {
+      "0.5": {
+        "accuracy": 0.2,
+        "abstention": 0.15,
+        "margin": 0.07213365496811094,
+        "entropy": 1.5702657278399212,
+        "flip_rate": 0.05
+      },
+      "2.0": {
+        "accuracy": 0.2,
+        "abstention": 0.2,
+        "margin": 0.05837484129615581,
+        "entropy": 1.5719354444388716,
+        "flip_rate": 0.05
+      }
+    },
+    "neuron_decreaser": {
+      "0.5": {
+        "accuracy": 0.2,
+        "abstention": 0.2,
+        "margin": 0.06606922495657974,
+        "entropy": 1.5715521416107339,
+        "flip_rate": 0.0
+      },
+      "2.0": {
+        "accuracy": 0.2,
+        "abstention": 0.15,
+        "margin": 0.07299312279747543,
+        "entropy": 1.569129233475752,
+        "flip_rate": 0.05
+      }
+    }
+  }
+}

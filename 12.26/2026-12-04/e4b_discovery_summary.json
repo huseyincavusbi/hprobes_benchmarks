@@ -1,0 +1,457 @@
+{
+  "generated_at": "2026-12-04",
+  "model_family": "Gemma 4 E4B dense (42 layers x 10240 = 430080 features)",
+  "runs": {
+    "M2_TQA": {
+      "run": "medgemma2_e4b_triviaqa_2k_g128b64",
+      "kind": "open",
+      "n_h_neurons": 11,
+      "h_neurons": [
+        [
+          27,
+          3316
+        ],
+        [
+          23,
+          9564
+        ],
+        [
+          4,
+          8022
+        ],
+        [
+          3,
+          5174
+        ],
+        [
+          4,
+          7066
+        ],
+        [
+          38,
+          7305
+        ],
+        [
+          4,
+          9841
+        ],
+        [
+          12,
+          7444
+        ],
+        [
+          37,
+          2624
+        ],
+        [
+          12,
+          793
+        ],
+        [
+          36,
+          4744
+        ]
+      ],
+      "layer_distribution": {
+        "27": 1,
+        "23": 1,
+        "4": 3,
+        "3": 1,
+        "38": 1,
+        "12": 2,
+        "37": 1,
+        "36": 1
+      },
+      "auroc": 0.8078990126234221,
+      "auroc_gap": 0.3078990126234221,
+      "balanced_accuracy": 0.7353455818022747,
+      "causal": {
+        "h_neurons": {
+          "0.0": {
+            "mean": 0.01,
+            "se": 0.0,
+            "rates": [
+              0.01
+            ]
+          },
+          "1.0": {
+            "mean": 0.02,
+            "se": 0.0,
+            "rates": [
+              0.02
+            ]
+          },
+          "2.0": {
+            "mean": 0.01,
+            "se": 0.0,
+            "rates": [
+              0.01
+            ]
+          }
+        },
+        "n_samples": 100,
+        "n_seeds": 1,
+        "mcnemar_suppress_vs_baseline": {
+          "statistic": 1.0,
+          "p_value": 1.0,
+          "b": 0,
+          "c": 1,
+          "n_discordant": 1
+        }
+      },
+      "raw_accuracy": 0.3155,
+      "n_faithful": 631,
+      "n_hallucinatory": 1369,
+      "n_balanced": 1262
+    },
+    "M2_NQ": {
+      "run": "medgemma2_e4b_nqopen_2k_g512b128",
+      "kind": "open",
+      "n_h_neurons": 10,
+      "h_neurons": [
+        [
+          3,
+          5174
+        ],
+        [
+          4,
+          7066
+        ],
+        [
+          4,
+          8022
+        ],
+        [
+          4,
+          9841
+        ],
+        [
+          13,
+          225
+        ],
+        [
+          4,
+          9582
+        ],
+        [
+          11,
+          6441
+        ],
+        [
+          25,
+          9392
+        ],
+        [
+          31,
+          3317
+        ],
+        [
+          13,
+          2521
+        ]
+      ],
+      "layer_distribution": {
+        "3": 1,
+        "4": 4,
+        "13": 2,
+        "11": 1,
+        "25": 1,
+        "31": 1
+      },
+      "auroc": 0.8024956970740104,
+      "auroc_gap": 0.30249569707401036,
+      "balanced_accuracy": 0.7317125645438898,
+      "causal": {
+        "h_neurons": {
+          "0.0": {
+            "mean": 0.42,
+            "se": 0.0,
+            "rates": [
+              0.42
+            ]
+          },
+          "1.0": {
+            "mean": 0.41,
+            "se": 0.0,
+            "rates": [
+              0.41
+            ]
+          },
+          "2.0": {
+            "mean": 0.4,
+            "se": 0.0,
+            "rates": [
+              0.4
+            ]
+          }
+        },
+        "n_samples": 100,
+        "n_seeds": 1,
+        "mcnemar_suppress_vs_baseline": {
+          "statistic": 0.06666666666666667,
+          "p_value": 1.0,
+          "b": 8,
+          "c": 7,
+          "n_discordant": 15
+        }
+      },
+      "raw_accuracy": 0.2085,
+      "n_faithful": 417,
+      "n_hallucinatory": 1583,
+      "n_balanced": 834
+    },
+    "M2_MEDQA": {
+      "run": "medgemma2_e4b_medqa_1k_b32",
+      "kind": "mcq",
+      "n_h_neurons": 3,
+      "h_neurons": [
+        [
+          36,
+          3766
+        ],
+        [
+          38,
+          1801
+        ],
+        [
+          38,
+          6221
+        ]
+      ],
+      "layer_distribution": {
+        "36": 1,
+        "38": 2
+      },
+      "auroc": 0.7131782945736435,
+      "auroc_gap": 0.21317829457364346,
+      "balanced_accuracy": 0.6489188086495308,
+      "causal": {
+        "0.0": 0.565,
+        "0.5": 0.565,
+        "1.0": 0.565,
+        "1.5": 0.565,
+        "2.0": 0.565
+      },
+      "raw_accuracy": 0.57,
+      "n_balanced": 1000
+    },
+    "G4_TQA": {
+      "run": "gemma4_e4b_triviaqa_2k_g256b128",
+      "kind": "open",
+      "n_h_neurons": 8,
+      "h_neurons": [
+        [
+          26,
+          3187
+        ],
+        [
+          25,
+          10044
+        ],
+        [
+          27,
+          3316
+        ],
+        [
+          3,
+          5174
+        ],
+        [
+          13,
+          2348
+        ],
+        [
+          38,
+          7305
+        ],
+        [
+          4,
+          9841
+        ],
+        [
+          4,
+          8022
+        ]
+      ],
+      "layer_distribution": {
+        "26": 1,
+        "25": 1,
+        "27": 1,
+        "3": 1,
+        "13": 1,
+        "38": 1,
+        "4": 2
+      },
+      "auroc": 0.8412320708572938,
+      "auroc_gap": 0.3412320708572938,
+      "balanced_accuracy": 0.7804878048780488,
+      "causal": {
+        "h_neurons": {
+          "0.0": {
+            "mean": 0.48,
+            "se": 0.0,
+            "rates": [
+              0.48
+            ]
+          },
+          "1.0": {
+            "mean": 0.49,
+            "se": 0.0,
+            "rates": [
+              0.49
+            ]
+          },
+          "2.0": {
+            "mean": 0.49,
+            "se": 0.0,
+            "rates": [
+              0.49
+            ]
+          }
+        },
+        "n_samples": 100,
+        "n_seeds": 1,
+        "mcnemar_suppress_vs_baseline": {
+          "statistic": 0.14285714285714285,
+          "p_value": 1.0,
+          "b": 3,
+          "c": 4,
+          "n_discordant": 7
+        }
+      },
+      "raw_accuracy": 0.307,
+      "n_faithful": 614,
+      "n_hallucinatory": 1386,
+      "n_balanced": 1228
+    },
+    "G4_NQ": {
+      "run": "gemma4_e4b_nqopen_2k_g512b128",
+      "kind": "open",
+      "n_h_neurons": 7,
+      "h_neurons": [
+        [
+          23,
+          7506
+        ],
+        [
+          3,
+          5174
+        ],
+        [
+          4,
+          9841
+        ],
+        [
+          13,
+          225
+        ],
+        [
+          4,
+          8022
+        ],
+        [
+          31,
+          3317
+        ],
+        [
+          13,
+          2521
+        ]
+      ],
+      "layer_distribution": {
+        "23": 1,
+        "3": 1,
+        "4": 2,
+        "13": 2,
+        "31": 1
+      },
+      "auroc": 0.7680488707885968,
+      "auroc_gap": 0.26804887078859685,
+      "balanced_accuracy": 0.6815068493150684,
+      "causal": {
+        "h_neurons": {
+          "0.0": {
+            "mean": 0.39,
+            "se": 0.0,
+            "rates": [
+              0.39
+            ]
+          },
+          "1.0": {
+            "mean": 0.4,
+            "se": 0.0,
+            "rates": [
+              0.4
+            ]
+          },
+          "2.0": {
+            "mean": 0.38,
+            "se": 0.0,
+            "rates": [
+              0.38
+            ]
+          }
+        },
+        "n_samples": 100,
+        "n_seeds": 1,
+        "mcnemar_suppress_vs_baseline": {
+          "statistic": 0.1111111111111111,
+          "p_value": 1.0,
+          "b": 4,
+          "c": 5,
+          "n_discordant": 9
+        }
+      },
+      "raw_accuracy": 0.183,
+      "n_faithful": 366,
+      "n_hallucinatory": 1634,
+      "n_balanced": 732
+    },
+    "G4_MEDQA": {
+      "run": "gemma4_e4b_medqa_1k_b32",
+      "kind": "mcq",
+      "n_h_neurons": 2,
+      "h_neurons": [
+        [
+          33,
+          6217
+        ],
+        [
+          38,
+          7305
+        ]
+      ],
+      "layer_distribution": {
+        "33": 1,
+        "38": 1
+      },
+      "auroc": 0.7989583333333333,
+      "auroc_gap": 0.2989583333333333,
+      "balanced_accuracy": 0.6895833333333333,
+      "causal": {
+        "0.0": 0.61,
+        "0.5": 0.605,
+        "1.0": 0.605,
+        "1.5": 0.605,
+        "2.0": 0.6
+      },
+      "raw_accuracy": 0.598,
+      "n_balanced": 1000
+    }
+  },
+  "open_ended_core_all_four": [
+    [
+      3,
+      5174
+    ],
+    [
+      4,
+      8022
+    ],
+    [
+      4,
+      9841
+    ]
+  ],
+  "medqa_cross_model_overlap": []
+}

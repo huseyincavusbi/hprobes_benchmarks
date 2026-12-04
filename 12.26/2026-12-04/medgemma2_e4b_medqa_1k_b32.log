@@ -1,0 +1,38 @@
+
+hprobes v0.13.0  |  model: google/medgemma-2-E4B-it  |  samples: 1000
+────────────────────────────────────────────────────────────────────
+  Mode:        MCQ  (format=medqa)
+  Dataset:     medqa_us_test_shuf42.jsonl  (1000 samples)
+  Keys:        options_key='options'  answer_key='answer_idx'
+  Loading google/medgemma-2-E4B-it...[transformers] Reading global config value for per-layer attribute `head_dim` on a heterogeneous config. Only do this if the caller can safely handle heterogeneous configs; code that assumes a homogeneous model may use the global value incorrectly.
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 377/2076 [00:00<00:00, 3759.07it/s]Loading weights:  36%|███▋      | 753/2076 [00:00<00:00, 3625.81it/s]Loading weights:  54%|█████▍    | 1116/2076 [00:01<00:01, 507.83it/s]Loading weights:  64%|██████▍   | 1325/2076 [00:02<00:01, 517.79it/s]Loading weights:  71%|███████   | 1473/2076 [00:02<00:01, 561.28it/s]Loading weights:  90%|████████▉ | 1864/2076 [00:02<00:00, 908.85it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 864.70it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 998.38it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1227.30it/s]
+ done
+  Fitting (l1_C=1.0)...[hprobes] Layers: 42  |  Features: 430,080
+CETT extraction:   0%|          | 0/1000 [00:00<?, ?it/s]CETT extraction:   3%|▎         | 32/1000 [00:02<01:14, 12.99it/s]CETT extraction:   6%|▋         | 64/1000 [00:04<01:07, 13.81it/s]CETT extraction:  10%|▉         | 96/1000 [00:07<01:10, 12.78it/s]CETT extraction:  13%|█▎        | 128/1000 [00:09<01:07, 12.96it/s]CETT extraction:  16%|█▌        | 160/1000 [00:12<01:08, 12.35it/s]CETT extraction:  19%|█▉        | 192/1000 [00:16<01:18, 10.35it/s]CETT extraction:  22%|██▏       | 224/1000 [00:19<01:11, 10.92it/s]CETT extraction:  26%|██▌       | 256/1000 [00:22<01:07, 10.99it/s]CETT extraction:  29%|██▉       | 288/1000 [00:24<00:59, 11.88it/s]CETT extraction:  32%|███▏      | 320/1000 [00:27<00:57, 11.90it/s]CETT extraction:  35%|███▌      | 352/1000 [00:29<00:55, 11.73it/s]CETT extraction:  38%|███▊      | 384/1000 [00:32<00:49, 12.54it/s]CETT extraction:  42%|████▏     | 416/1000 [00:34<00:45, 12.93it/s]CETT extraction:  45%|████▍     | 448/1000 [00:37<00:44, 12.39it/s]CETT extraction:  48%|████▊     | 480/1000 [00:40<00:47, 10.99it/s]CETT extraction:  51%|█████     | 512/1000 [00:43<00:43, 11.33it/s]CETT extraction:  54%|█████▍    | 544/1000 [00:45<00:38, 11.90it/s]CETT extraction:  58%|█████▊    | 576/1000 [00:48<00:36, 11.58it/s]CETT extraction:  61%|██████    | 608/1000 [00:51<00:32, 12.14it/s]CETT extraction:  64%|██████▍   | 640/1000 [00:53<00:30, 11.97it/s]CETT extraction:  67%|██████▋   | 672/1000 [00:56<00:26, 12.27it/s]CETT extraction:  70%|███████   | 704/1000 [00:59<00:25, 11.60it/s]CETT extraction:  74%|███████▎  | 736/1000 [01:01<00:21, 12.11it/s]CETT extraction:  77%|███████▋  | 768/1000 [01:05<00:21, 11.01it/s]CETT extraction:  80%|████████  | 800/1000 [01:07<00:17, 11.28it/s]CETT extraction:  83%|████████▎ | 832/1000 [01:10<00:14, 11.86it/s]CETT extraction:  86%|████████▋ | 864/1000 [01:13<00:11, 11.60it/s]CETT extraction:  90%|████████▉ | 896/1000 [01:15<00:08, 12.49it/s]CETT extraction:  93%|█████████▎| 928/1000 [01:17<00:05, 12.92it/s]CETT extraction:  96%|█████████▌| 960/1000 [01:20<00:03, 12.55it/s]CETT extraction:  99%|█████████▉| 992/1000 [01:26<00:00,  8.80it/s]CETT extraction: 100%|██████████| 1000/1000 [01:26<00:00, 11.56it/s]
+[hprobes] Valid: 1000  |  Accuracy: 0.570
+[hprobes] H-Neurons: 3  |  Ratio: 0.007‰
+[hprobes] Top layers: [(38, 2), (36, 1)]
+ done
+  H-Neurons:   3  (0.007‰ of all features)
+  Accuracy:    0.570
+  Layers:      {36: 1, 38: 2}
+
+  Scoring...
+[hprobes] AUROC: 0.713  |  Random: 0.500  |  Gap: +0.213
+  AUROC:           0.713
+  Random baseline: 0.500
+  AUROC gap:      +0.213
+  Balanced acc:    0.649
+
+  Causal validation (alpha → accuracy):
+    0.0 → 0.565  ← full suppression
+    0.5 → 0.565
+    1.0 → 0.565  ← baseline
+    1.5 → 0.565
+    2.0 → 0.565  ← amplification
+
+  Saved → /home/ubuntu/results/medgemma2_e4b_medqa_1k_b32.json  +  medgemma2_e4b_medqa_1k_b32.pkl
+────────────────────────────────────────────────────────────────────
+
