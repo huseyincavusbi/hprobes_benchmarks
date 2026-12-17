@@ -1,0 +1,4 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [03:35<00:00, 21.50s/it]Fetching 10 files: 100%|██████████| 10/10 [03:35<00:00, 21.50s/it]
+/Volumes/game/mlx-env/lib/python3.12/site-packages/transformers/audio_utils.py:860: UserWarning: At least one mel filter has all zero values. The value for `num_mel_filters` (128) may be set too high. Or, the value for `num_frequency_bins` (257) may be set too low.
+  warnings.warn(
+2

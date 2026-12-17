@@ -1,0 +1,251 @@
+(null): No such file or directory
+(null): No such file or directory
+  Device map: cuda:0
+  Dtype: torch.bfloat16
+  Cache: ~/.cache/huggingface (HF default)
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   0%|          | 1/883 [00:00<04:39,  3.15it/s]Loading weights:   2%|▏         | 15/883 [00:00<00:20, 43.01it/s]Loading weights:   3%|▎         | 30/883 [00:00<00:12, 69.95it/s]Loading weights:   5%|▍         | 44/883 [00:00<00:09, 85.74it/s]Loading weights:   7%|▋         | 64/883 [00:00<00:07, 115.97it/s]Loading weights:   9%|▉         | 81/883 [00:00<00:06, 125.74it/s]Loading weights:  11%|█         | 95/883 [00:01<00:06, 124.21it/s]Loading weights:  12%|█▏        | 109/883 [00:01<00:06, 123.87it/s]Loading weights:  15%|█▍        | 130/883 [00:01<00:05, 145.67it/s]Loading weights:  17%|█▋        | 146/883 [00:01<00:05, 136.81it/s]Loading weights:  18%|█▊        | 161/883 [00:01<00:05, 123.92it/s]Loading weights:  20%|█▉        | 174/883 [00:01<00:05, 122.24it/s]Loading weights:  21%|██        | 187/883 [00:02<00:11, 62.92it/s] Loading weights:  22%|██▏       | 198/883 [00:02<00:11, 59.76it/s]Loading weights:  23%|██▎       | 207/883 [00:02<00:13, 48.64it/s]Loading weights:  24%|██▍       | 214/883 [00:03<00:19, 34.58it/s]Loading weights:  25%|██▌       | 224/883 [00:03<00:17, 36.71it/s]Loading weights:  26%|██▌       | 229/883 [00:03<00:21, 30.93it/s]Loading weights:  27%|██▋       | 237/883 [00:03<00:18, 35.56it/s]Loading weights:  28%|██▊       | 250/883 [00:03<00:12, 49.52it/s]Loading weights:  30%|██▉       | 263/883 [00:03<00:09, 63.11it/s]Loading weights:  31%|███▏      | 276/883 [00:04<00:07, 75.91it/s]Loading weights:  33%|███▎      | 289/883 [00:04<00:06, 87.38it/s]Loading weights:  34%|███▍      | 303/883 [00:04<00:06, 96.29it/s]Loading weights:  36%|███▌      | 316/883 [00:04<00:05, 98.90it/s]Loading weights:  37%|███▋      | 330/883 [00:04<00:05, 103.21it/s]Loading weights:  39%|███▉      | 347/883 [00:04<00:04, 119.31it/s]Loading weights:  41%|████      | 360/883 [00:04<00:04, 120.59it/s]Loading weights:  42%|████▏     | 375/883 [00:04<00:03, 128.55it/s]Loading weights:  44%|████▍     | 389/883 [00:04<00:04, 121.65it/s]Loading weights:  46%|████▌     | 404/883 [00:05<00:03, 129.15it/s]Loading weights:  47%|████▋     | 419/883 [00:05<00:03, 127.96it/s]Loading weights:  49%|████▉     | 433/883 [00:05<00:03, 124.19it/s]Loading weights:  55%|█████▌    | 489/883 [00:05<00:01, 239.64it/s]Loading weights:  66%|██████▌   | 583/883 [00:05<00:00, 428.27it/s]Loading weights:  76%|███████▌  | 669/883 [00:05<00:00, 548.16it/s]Loading weights:  85%|████████▍ | 748/883 [00:05<00:00, 614.83it/s]Loading weights:  95%|█████████▌| 839/883 [00:05<00:00, 690.36it/s]Loading weights: 100%|██████████| 883/883 [00:05<00:00, 151.33it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1604.90it/s]
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 1759.36it/s]
+  Resolved device: cuda:0
+[cm] vector=1000 eval=300 layers=34
+[cm] vector capture 50/1000
+[cm] vector capture 100/1000
+[cm] vector capture 150/1000
+[cm] vector capture 200/1000
+[cm] vector capture 250/1000
+[cm] vector capture 300/1000
+[cm] vector capture 350/1000
+[cm] vector capture 400/1000
+[cm] vector capture 450/1000
+[cm] vector capture 500/1000
+[cm] vector capture 550/1000
+[cm] vector capture 600/1000
+[cm] vector capture 650/1000
+[cm] vector capture 700/1000
+[cm] vector capture 750/1000
+[cm] vector capture 800/1000
+[cm] vector capture 850/1000
+[cm] vector capture 900/1000
+[cm] vector capture 950/1000
+[cm] vector capture 1000/1000
+[cm] fitting layer readouts
+[cm] best layer 33 r2=0.8697; using layer 16
+[cm] high=20 low=20 trials
+[cm] eval 10/300 rows=320
+[cm] eval 20/300 rows=640
+[cm] eval 30/300 rows=960
+[cm] eval 40/300 rows=1280
+[cm] eval 50/300 rows=1600
+[cm] eval 60/300 rows=1920
+[cm] eval 70/300 rows=2240
+[cm] eval 80/300 rows=2560
+[cm] eval 90/300 rows=2880
+[cm] eval 100/300 rows=3200
+[cm] eval 110/300 rows=3520
+[cm] eval 120/300 rows=3840
+[cm] eval 130/300 rows=4160
+[cm] eval 140/300 rows=4480
+[cm] eval 150/300 rows=4800
+[cm] eval 160/300 rows=5120
+[cm] eval 170/300 rows=5440
+[cm] eval 180/300 rows=5760
+[cm] eval 190/300 rows=6080
+[cm] eval 200/300 rows=6400
+[cm] eval 210/300 rows=6720
+[cm] eval 220/300 rows=7040
+[cm] eval 230/300 rows=7360
+[cm] eval 240/300 rows=7680
+[cm] eval 250/300 rows=8000
+[cm] eval 260/300 rows=8320
+[cm] eval 270/300 rows=8640
+[cm] eval 280/300 rows=8960
+[cm] eval 290/300 rows=9280
+[cm] eval 300/300 rows=9600
+{
+  "n_vector_samples": 1000,
+  "n_eval_samples": 300,
+  "selected_confidence_layer": 16,
+  "confidence_layer_r2": -0.48337126861232793,
+  "best_readout_layer": 33,
+  "best_readout_r2": 0.8696582556753192,
+  "layer_ranking": [
+    {
+      "layer": 33,
+      "r2": 0.8696582556753192
+    },
+    {
+      "layer": 32,
+      "r2": 0.8681201405411866
+    },
+    {
+      "layer": 31,
+      "r2": 0.8303249006137005
+    },
+    {
+      "layer": 30,
+      "r2": 0.8122993100321132
+    },
+    {
+      "layer": 29,
+      "r2": 0.7820112539151072
+    },
+    {
+      "layer": 28,
+      "r2": 0.759089931266647
+    },
+    {
+      "layer": 27,
+      "r2": 0.7559077474618816
+    },
+    {
+      "layer": 26,
+      "r2": 0.7536992443337974
+    },
+    {
+      "layer": 25,
+      "r2": 0.722008868649187
+    },
+    {
+      "layer": 24,
+      "r2": 0.7157869796761884
+    },
+    {
+      "layer": 23,
+      "r2": 0.6724855774406092
+    },
+    {
+      "layer": 22,
+      "r2": 0.42837216542394935
+    },
+    {
+      "layer": 21,
+      "r2": 0.4233151933208039
+    },
+    {
+      "layer": 20,
+      "r2": 0.25647613284585224
+    },
+    {
+      "layer": 19,
+      "r2": 0.12197470934146745
+    },
+    {
+      "layer": 18,
+      "r2": 0.09694250213615818
+    },
+    {
+      "layer": 17,
+      "r2": 0.03441559299208115
+    },
+    {
+      "layer": 16,
+      "r2": -0.48337126861232793
+    },
+    {
+      "layer": 15,
+      "r2": -0.6046928370971837
+    },
+    {
+      "layer": 13,
+      "r2": -0.9177284891575734
+    },
+    {
+      "layer": 14,
+      "r2": -0.9956258802004097
+    },
+    {
+      "layer": 12,
+      "r2": -1.0487696628161114
+    },
+    {
+      "layer": 8,
+      "r2": -1.122586183992654
+    },
+    {
+      "layer": 10,
+      "r2": -1.2641146709575097
+    },
+    {
+      "layer": 11,
+      "r2": -1.2764804520998325
+    },
+    {
+      "layer": 6,
+      "r2": -1.3233388439760774
+    },
+    {
+      "layer": 7,
+      "r2": -1.4279286481151043
+    },
+    {
+      "layer": 9,
+      "r2": -1.432326629440485
+    },
+    {
+      "layer": 4,
+      "r2": -1.5864129051171276
+    },
+    {
+      "layer": 2,
+      "r2": -1.5893424160918985
+    },
+    {
+      "layer": 5,
+      "r2": -1.6369231762069418
+    },
+    {
+      "layer": 1,
+      "r2": -1.6799840952969867
+    },
+    {
+      "layer": 0,
+      "r2": -1.7117773317086638
+    },
+    {
+      "layer": 3,
+      "r2": -1.7497442315782208
+    }
+  ],
+  "temperature": 4.072821959277209,
+  "confidence_vector_norm": 781.5718801375427,
+  "n_high": 20,
+  "n_low": 20,
+  "no_op_identical": true,
+  "conditions": [
+    "baseline",
+    "no_op",
+    "random_direction_s0_a0.5",
+    "random_direction_s0_a1.5",
+    "random_direction_s0_a2",
+    "random_direction_s1_a0.5",
+    "random_direction_s1_a1.5",
+    "random_direction_s1_a2",
+    "random_direction_s2_a0.5",
+    "random_direction_s2_a1.5",
+    "random_direction_s2_a2",
+    "norm_matched_s0_a0.5",
+    "norm_matched_s0_a1.5",
+    "norm_matched_s0_a2",
+    "norm_matched_s1_a0.5",
+    "norm_matched_s1_a1.5",
+    "norm_matched_s1_a2",
+    "norm_matched_s2_a0.5",
+    "norm_matched_s2_a1.5",
+    "norm_matched_s2_a2",
+    "neuron_random_L25_s0_a0.5",
+    "neuron_random_L25_s0_a1.5",
+    "neuron_random_L25_s0_a2",
+    "neuron_random_L25_s1_a0.5",
+    "neuron_random_L25_s1_a1.5",
+    "neuron_random_L25_s1_a2",
+    "neuron_random_L14_s0_a0.5",
+    "neuron_random_L14_s0_a1.5",
+    "neuron_random_L14_s0_a2",
+    "neuron_random_L14_s1_a0.5",
+    "neuron_random_L14_s1_a1.5",
+    "neuron_random_L14_s1_a2"
+  ],
+  "n_rows": 9600
+}
+elapsed 1589.2 s
+jsonl /home/admina/cotlab_runs/cm_4b_controls.jsonl

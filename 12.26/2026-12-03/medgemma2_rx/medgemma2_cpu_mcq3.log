@@ -1,0 +1,8 @@
+(null): No such file or directory
+[transformers] Reading global config value for per-layer attribute `head_dim` on a heterogeneous config. Only do this if the caller can safely handle heterogeneous configs; code that assumes a homogeneous model may use the global value incorrectly.
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  59%|█████▉    | 1225/2076 [00:00<00:00, 12247.91it/s]Loading weights: 100%|██████████| 2076/2076 [00:00<00:00, 12392.30it/s]
+loaded 3.8 s
+q1: expected=2 predicted=2 time=10.4s output='2'
+q2: expected=1 predicted=1 time=9.8s output='1'
+q3: expected=3 predicted=3 time=9.5s output='3'
+accuracy=3/3

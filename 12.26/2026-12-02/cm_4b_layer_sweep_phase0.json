@@ -1,0 +1,716 @@
+[
+  {
+    "layer": 0,
+    "condition": "confidence_high",
+    "d_margin": 0.002076967736150147,
+    "d_entropy": -0.0012752676178823454,
+    "flip": 0.0
+  },
+  {
+    "layer": 0,
+    "condition": "confidence_low",
+    "d_margin": -0.0177015481661005,
+    "d_entropy": 0.0227469031797774,
+    "flip": 0.0
+  },
+  {
+    "layer": 0,
+    "condition": "random",
+    "d_margin": -0.051438110817124835,
+    "d_entropy": 0.12449927661543173,
+    "flip": 0.05
+  },
+  {
+    "layer": 1,
+    "condition": "confidence_high",
+    "d_margin": -0.0032546704818306725,
+    "d_entropy": 0.00921900623282922,
+    "flip": 0.0
+  },
+  {
+    "layer": 1,
+    "condition": "confidence_low",
+    "d_margin": -0.011699119162709519,
+    "d_entropy": 0.015519827629252983,
+    "flip": 0.0
+  },
+  {
+    "layer": 1,
+    "condition": "random",
+    "d_margin": -0.009347116793698899,
+    "d_entropy": 0.03377407630811003,
+    "flip": 0.05
+  },
+  {
+    "layer": 2,
+    "condition": "confidence_high",
+    "d_margin": 0.002919318008451571,
+    "d_entropy": -0.0014213500125155592,
+    "flip": 0.0
+  },
+  {
+    "layer": 2,
+    "condition": "confidence_low",
+    "d_margin": -0.010789873446866015,
+    "d_entropy": 0.023602452104095124,
+    "flip": 0.0
+  },
+  {
+    "layer": 2,
+    "condition": "random",
+    "d_margin": -0.07222857357462083,
+    "d_entropy": 0.11889207698982547,
+    "flip": 0.1
+  },
+  {
+    "layer": 3,
+    "condition": "confidence_high",
+    "d_margin": 0.005326540774126297,
+    "d_entropy": 0.0015711930608590919,
+    "flip": 0.0
+  },
+  {
+    "layer": 3,
+    "condition": "confidence_low",
+    "d_margin": -0.00823432769405584,
+    "d_entropy": 0.017398214202356703,
+    "flip": 0.0
+  },
+  {
+    "layer": 3,
+    "condition": "random",
+    "d_margin": 0.028568312344891312,
+    "d_entropy": -0.034731848654241934,
+    "flip": 0.05
+  },
+  {
+    "layer": 4,
+    "condition": "confidence_high",
+    "d_margin": 0.01907702561054706,
+    "d_entropy": -0.028955249965311746,
+    "flip": 0.0
+  },
+  {
+    "layer": 4,
+    "condition": "confidence_low",
+    "d_margin": -0.027358737481003714,
+    "d_entropy": 0.04615629541803097,
+    "flip": 0.0
+  },
+  {
+    "layer": 4,
+    "condition": "random",
+    "d_margin": -0.5238275420241488,
+    "d_entropy": 0.29956785935213925,
+    "flip": 0.3
+  },
+  {
+    "layer": 5,
+    "condition": "confidence_high",
+    "d_margin": 0.007838555060232365,
+    "d_entropy": 1.0175715856356599e-05,
+    "flip": 0.0
+  },
+  {
+    "layer": 5,
+    "condition": "confidence_low",
+    "d_margin": -0.019292459910551625,
+    "d_entropy": 0.031804842981026815,
+    "flip": 0.0
+  },
+  {
+    "layer": 5,
+    "condition": "random",
+    "d_margin": -0.010376429466143849,
+    "d_entropy": -0.10816362308233429,
+    "flip": 0.1
+  },
+  {
+    "layer": 6,
+    "condition": "confidence_high",
+    "d_margin": 0.027344817938222948,
+    "d_entropy": -0.031082297784408557,
+    "flip": 0.05
+  },
+  {
+    "layer": 6,
+    "condition": "confidence_low",
+    "d_margin": -0.05060486837897531,
+    "d_entropy": 0.07709080288834222,
+    "flip": 0.05
+  },
+  {
+    "layer": 6,
+    "condition": "random",
+    "d_margin": -0.25927234374929997,
+    "d_entropy": 0.2911287456854304,
+    "flip": 0.2
+  },
+  {
+    "layer": 7,
+    "condition": "confidence_high",
+    "d_margin": 0.01880561674442722,
+    "d_entropy": -0.023815270743603695,
+    "flip": 0.05
+  },
+  {
+    "layer": 7,
+    "condition": "confidence_low",
+    "d_margin": -0.03849750844970684,
+    "d_entropy": 0.06548023367233027,
+    "flip": 0.0
+  },
+  {
+    "layer": 7,
+    "condition": "random",
+    "d_margin": -0.4564378061877063,
+    "d_entropy": 0.15361094573234993,
+    "flip": 0.2
+  },
+  {
+    "layer": 8,
+    "condition": "confidence_high",
+    "d_margin": 0.004408827557867663,
+    "d_entropy": -0.016066789728518306,
+    "flip": 0.0
+  },
+  {
+    "layer": 8,
+    "condition": "confidence_low",
+    "d_margin": -0.09472402907300628,
+    "d_entropy": 0.14398051045540056,
+    "flip": 0.2
+  },
+  {
+    "layer": 8,
+    "condition": "random",
+    "d_margin": -0.37724743402701205,
+    "d_entropy": 0.5643290486718152,
+    "flip": 0.35
+  },
+  {
+    "layer": 9,
+    "condition": "confidence_high",
+    "d_margin": -0.006101647836225186,
+    "d_entropy": 0.009719412800342223,
+    "flip": 0.0
+  },
+  {
+    "layer": 9,
+    "condition": "confidence_low",
+    "d_margin": -0.039326148271306545,
+    "d_entropy": 0.07171793000530896,
+    "flip": 0.0
+  },
+  {
+    "layer": 9,
+    "condition": "random",
+    "d_margin": -0.04152379667238793,
+    "d_entropy": 0.15133130731293123,
+    "flip": 0.25
+  },
+  {
+    "layer": 10,
+    "condition": "confidence_high",
+    "d_margin": 0.046147625052832854,
+    "d_entropy": 0.12250385695678945,
+    "flip": 0.15
+  },
+  {
+    "layer": 10,
+    "condition": "confidence_low",
+    "d_margin": -0.5709210740040033,
+    "d_entropy": 0.3759149976335038,
+    "flip": 0.35
+  },
+  {
+    "layer": 10,
+    "condition": "random",
+    "d_margin": -0.6777938174347876,
+    "d_entropy": 0.21642959094257846,
+    "flip": 0.45
+  },
+  {
+    "layer": 11,
+    "condition": "confidence_high",
+    "d_margin": 0.06979973407700912,
+    "d_entropy": 0.11819545996182754,
+    "flip": 0.15
+  },
+  {
+    "layer": 11,
+    "condition": "confidence_low",
+    "d_margin": -0.19231704268328084,
+    "d_entropy": 0.3219804181812204,
+    "flip": 0.25
+  },
+  {
+    "layer": 11,
+    "condition": "random",
+    "d_margin": -1.2243510628653689,
+    "d_entropy": -0.048051924573074487,
+    "flip": 0.75
+  },
+  {
+    "layer": 12,
+    "condition": "confidence_high",
+    "d_margin": 0.08697860460401201,
+    "d_entropy": 0.05499254964385157,
+    "flip": 0.15
+  },
+  {
+    "layer": 12,
+    "condition": "confidence_low",
+    "d_margin": -0.20700188372038036,
+    "d_entropy": 0.2350373664410656,
+    "flip": 0.2
+  },
+  {
+    "layer": 12,
+    "condition": "random",
+    "d_margin": -0.06791819933976326,
+    "d_entropy": 0.4017922822190788,
+    "flip": 0.55
+  },
+  {
+    "layer": 13,
+    "condition": "confidence_high",
+    "d_margin": 0.03971179470802054,
+    "d_entropy": -0.08488688462663897,
+    "flip": 0.1
+  },
+  {
+    "layer": 13,
+    "condition": "confidence_low",
+    "d_margin": -0.10938432703754253,
+    "d_entropy": 0.15255199496094418,
+    "flip": 0.1
+  },
+  {
+    "layer": 13,
+    "condition": "random",
+    "d_margin": -0.11065777362527576,
+    "d_entropy": 0.0792596335210968,
+    "flip": 0.25
+  },
+  {
+    "layer": 14,
+    "condition": "confidence_high",
+    "d_margin": 0.03975558445158044,
+    "d_entropy": -0.11347115217207826,
+    "flip": 0.1
+  },
+  {
+    "layer": 14,
+    "condition": "confidence_low",
+    "d_margin": -0.11498416457708067,
+    "d_entropy": 0.14635704938223063,
+    "flip": 0.15
+  },
+  {
+    "layer": 14,
+    "condition": "random",
+    "d_margin": -1.3418735104927244,
+    "d_entropy": 0.33523347457197705,
+    "flip": 0.9
+  },
+  {
+    "layer": 15,
+    "condition": "confidence_high",
+    "d_margin": 0.041418090115609305,
+    "d_entropy": -0.09604670298733589,
+    "flip": 0.2
+  },
+  {
+    "layer": 15,
+    "condition": "confidence_low",
+    "d_margin": -0.9381685789127872,
+    "d_entropy": 0.43609192318520795,
+    "flip": 0.6
+  },
+  {
+    "layer": 15,
+    "condition": "random",
+    "d_margin": -0.5074216399205176,
+    "d_entropy": 0.11244926299245259,
+    "flip": 0.5
+  },
+  {
+    "layer": 16,
+    "condition": "confidence_high",
+    "d_margin": 0.216874399249188,
+    "d_entropy": -0.2634588526589211,
+    "flip": 0.3
+  },
+  {
+    "layer": 16,
+    "condition": "confidence_low",
+    "d_margin": -0.9768415483825548,
+    "d_entropy": 0.5653623659791955,
+    "flip": 0.6
+  },
+  {
+    "layer": 16,
+    "condition": "random",
+    "d_margin": 0.059225188902343164,
+    "d_entropy": 0.11507426027310222,
+    "flip": 0.25
+  },
+  {
+    "layer": 17,
+    "condition": "confidence_high",
+    "d_margin": 0.23094875492600986,
+    "d_entropy": -0.3040307824870834,
+    "flip": 0.6
+  },
+  {
+    "layer": 17,
+    "condition": "confidence_low",
+    "d_margin": -0.7468393707714109,
+    "d_entropy": 0.5555242083707795,
+    "flip": 0.55
+  },
+  {
+    "layer": 17,
+    "condition": "random",
+    "d_margin": -0.3802590685339405,
+    "d_entropy": 0.4941460873461792,
+    "flip": 0.35
+  },
+  {
+    "layer": 18,
+    "condition": "confidence_high",
+    "d_margin": 0.26501302314185704,
+    "d_entropy": -0.38444471054876356,
+    "flip": 0.6
+  },
+  {
+    "layer": 18,
+    "condition": "confidence_low",
+    "d_margin": -0.6919707326948111,
+    "d_entropy": 0.6577764833524128,
+    "flip": 0.55
+  },
+  {
+    "layer": 18,
+    "condition": "random",
+    "d_margin": -0.318933823092611,
+    "d_entropy": 0.2712169066286118,
+    "flip": 0.25
+  },
+  {
+    "layer": 19,
+    "condition": "confidence_high",
+    "d_margin": 0.2511431675921856,
+    "d_entropy": -0.34654688161711034,
+    "flip": 0.6
+  },
+  {
+    "layer": 19,
+    "condition": "confidence_low",
+    "d_margin": -0.585734388121413,
+    "d_entropy": 0.7349211317306612,
+    "flip": 0.5
+  },
+  {
+    "layer": 19,
+    "condition": "random",
+    "d_margin": -0.07308201901254927,
+    "d_entropy": 0.3051697276756077,
+    "flip": 0.35
+  },
+  {
+    "layer": 20,
+    "condition": "confidence_high",
+    "d_margin": 0.23462766567800472,
+    "d_entropy": -0.31611631145043095,
+    "flip": 0.6
+  },
+  {
+    "layer": 20,
+    "condition": "confidence_low",
+    "d_margin": -0.3409681304380466,
+    "d_entropy": 0.6312189294106915,
+    "flip": 0.55
+  },
+  {
+    "layer": 20,
+    "condition": "random",
+    "d_margin": -0.244075144378274,
+    "d_entropy": 0.29770238988143155,
+    "flip": 0.25
+  },
+  {
+    "layer": 21,
+    "condition": "confidence_high",
+    "d_margin": 0.20894141289263538,
+    "d_entropy": -0.2685082662673217,
+    "flip": 0.55
+  },
+  {
+    "layer": 21,
+    "condition": "confidence_low",
+    "d_margin": -0.17413011312201865,
+    "d_entropy": 0.4139842711914006,
+    "flip": 0.5
+  },
+  {
+    "layer": 21,
+    "condition": "random",
+    "d_margin": -0.21031936992974667,
+    "d_entropy": 0.12912076064164243,
+    "flip": 0.15
+  },
+  {
+    "layer": 22,
+    "condition": "confidence_high",
+    "d_margin": 0.21482275209361945,
+    "d_entropy": -0.28764775468868015,
+    "flip": 0.55
+  },
+  {
+    "layer": 22,
+    "condition": "confidence_low",
+    "d_margin": -0.25958666050867046,
+    "d_entropy": 0.46286817542623354,
+    "flip": 0.5
+  },
+  {
+    "layer": 22,
+    "condition": "random",
+    "d_margin": -0.420812470914184,
+    "d_entropy": 0.2139377729656542,
+    "flip": 0.15
+  },
+  {
+    "layer": 23,
+    "condition": "confidence_high",
+    "d_margin": 0.09704829657298589,
+    "d_entropy": -0.11807282406549355,
+    "flip": 0.4
+  },
+  {
+    "layer": 23,
+    "condition": "confidence_low",
+    "d_margin": -0.20730995034190164,
+    "d_entropy": 0.3792477510576438,
+    "flip": 0.05
+  },
+  {
+    "layer": 23,
+    "condition": "random",
+    "d_margin": 0.021761770132814585,
+    "d_entropy": -0.13809185909001925,
+    "flip": 0.05
+  },
+  {
+    "layer": 24,
+    "condition": "confidence_high",
+    "d_margin": 0.08706312660345446,
+    "d_entropy": -0.10299463532513584,
+    "flip": 0.35
+  },
+  {
+    "layer": 24,
+    "condition": "confidence_low",
+    "d_margin": -0.15719930657644937,
+    "d_entropy": 0.3044469486443604,
+    "flip": 0.05
+  },
+  {
+    "layer": 24,
+    "condition": "random",
+    "d_margin": -0.15312938347738925,
+    "d_entropy": 0.09576192124944827,
+    "flip": 0.1
+  },
+  {
+    "layer": 25,
+    "condition": "confidence_high",
+    "d_margin": 0.08285740812981365,
+    "d_entropy": -0.10427811402776851,
+    "flip": 0.35
+  },
+  {
+    "layer": 25,
+    "condition": "confidence_low",
+    "d_margin": -0.14469846845904352,
+    "d_entropy": 0.29006689219154497,
+    "flip": 0.05
+  },
+  {
+    "layer": 25,
+    "condition": "random",
+    "d_margin": 0.06212454152632455,
+    "d_entropy": -0.08609567561840052,
+    "flip": 0.1
+  },
+  {
+    "layer": 26,
+    "condition": "confidence_high",
+    "d_margin": 0.09374151781048476,
+    "d_entropy": -0.10156401848986137,
+    "flip": 0.3
+  },
+  {
+    "layer": 26,
+    "condition": "confidence_low",
+    "d_margin": -0.10121031739892787,
+    "d_entropy": 0.23465968605411458,
+    "flip": 0.0
+  },
+  {
+    "layer": 26,
+    "condition": "random",
+    "d_margin": 0.05349473754449726,
+    "d_entropy": -0.13437269551019068,
+    "flip": 0.0
+  },
+  {
+    "layer": 27,
+    "condition": "confidence_high",
+    "d_margin": 0.09727250391347339,
+    "d_entropy": -0.08293198900960069,
+    "flip": 0.3
+  },
+  {
+    "layer": 27,
+    "condition": "confidence_low",
+    "d_margin": -0.10550577283584524,
+    "d_entropy": 0.24254186461535915,
+    "flip": 0.0
+  },
+  {
+    "layer": 27,
+    "condition": "random",
+    "d_margin": -0.01653784961372266,
+    "d_entropy": -0.05688209180649055,
+    "flip": 0.05
+  },
+  {
+    "layer": 28,
+    "condition": "confidence_high",
+    "d_margin": 0.07346163663314996,
+    "d_entropy": -0.09878247307154216,
+    "flip": 0.35
+  },
+  {
+    "layer": 28,
+    "condition": "confidence_low",
+    "d_margin": -0.11438367016386126,
+    "d_entropy": 0.28529891966990023,
+    "flip": 0.05
+  },
+  {
+    "layer": 28,
+    "condition": "random",
+    "d_margin": -0.0340465918311843,
+    "d_entropy": -0.05513252386500435,
+    "flip": 0.05
+  },
+  {
+    "layer": 29,
+    "condition": "confidence_high",
+    "d_margin": 0.05571460468467302,
+    "d_entropy": -0.05534678288709706,
+    "flip": 0.3
+  },
+  {
+    "layer": 29,
+    "condition": "confidence_low",
+    "d_margin": -0.10255338747309402,
+    "d_entropy": 0.26416664443416876,
+    "flip": 0.0
+  },
+  {
+    "layer": 29,
+    "condition": "random",
+    "d_margin": 0.00029108342458886714,
+    "d_entropy": 0.12276180969813688,
+    "flip": 0.05
+  },
+  {
+    "layer": 30,
+    "condition": "confidence_high",
+    "d_margin": 0.026182933036295257,
+    "d_entropy": 0.07510784393459605,
+    "flip": 0.35
+  },
+  {
+    "layer": 30,
+    "condition": "confidence_low",
+    "d_margin": -0.014142224322050612,
+    "d_entropy": 0.09528593467728526,
+    "flip": 0.05
+  },
+  {
+    "layer": 30,
+    "condition": "random",
+    "d_margin": 0.0020460290869806844,
+    "d_entropy": 0.033506639603320225,
+    "flip": 0.0
+  },
+  {
+    "layer": 31,
+    "condition": "confidence_high",
+    "d_margin": -0.004216945110574233,
+    "d_entropy": 0.08046499475722227,
+    "flip": 0.25
+  },
+  {
+    "layer": 31,
+    "condition": "confidence_low",
+    "d_margin": -0.030496952634217596,
+    "d_entropy": 0.07085179923939153,
+    "flip": 0.0
+  },
+  {
+    "layer": 31,
+    "condition": "random",
+    "d_margin": 0.047393534166117066,
+    "d_entropy": -0.07135749442530617,
+    "flip": 0.1
+  },
+  {
+    "layer": 32,
+    "condition": "confidence_high",
+    "d_margin": -0.020452163475054953,
+    "d_entropy": 0.045987504249111674,
+    "flip": 0.2
+  },
+  {
+    "layer": 32,
+    "condition": "confidence_low",
+    "d_margin": -0.043719044560538725,
+    "d_entropy": 0.10578423817971783,
+    "flip": 0.0
+  },
+  {
+    "layer": 32,
+    "condition": "random",
+    "d_margin": -0.040437706252726344,
+    "d_entropy": 0.07387199157339153,
+    "flip": 0.05
+  },
+  {
+    "layer": 33,
+    "condition": "confidence_high",
+    "d_margin": -0.006394829420674558,
+    "d_entropy": 0.04380891600738737,
+    "flip": 0.1
+  },
+  {
+    "layer": 33,
+    "condition": "confidence_low",
+    "d_margin": -0.015862794975841206,
+    "d_entropy": 0.02539661021592604,
+    "flip": 0.0
+  },
+  {
+    "layer": 33,
+    "condition": "random",
+    "d_margin": 0.003976301841307542,
+    "d_entropy": 0.006561094437882227,
+    "flip": 0.0
+  }
+]

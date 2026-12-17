@@ -1,0 +1,37 @@
+(null): No such file or directory
+
+hprobes v0.13.0  |  model: google/medgemma-2-E4B-it  |  samples: 5
+────────────────────────────────────────────────────────────────────
+  Mode:        MCQ  (format=mmlu)
+  Dataset:     medmcq5.jsonl  (5 samples)
+  Keys:        options_key='choices'  answer_key='answer'
+  Loading google/medgemma-2-E4B-it...[transformers] Reading global config value for per-layer attribute `head_dim` on a heterogeneous config. Only do this if the caller can safely handle heterogeneous configs; code that assumes a homogeneous model may use the global value incorrectly.
+Failed to load /home/admina/cotlab-env/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /home/admina/cotlab-env/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Failed to load /home/admina/cotlab-env/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /home/admina/cotlab-env/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so
+(null): No such file or directory
+W1203 19:43:28.032000 8972 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1203 19:43:28.082000 8972 torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  36%|███▌      | 749/2076 [00:00<00:00, 7472.12it/s]Loading weights:  72%|███████▏  | 1497/2076 [00:00<00:00, 6891.09it/s]Loading weights: 100%|██████████| 2076/2076 [00:00<00:00, 7449.89it/s]
+ done
+  Fitting (l1_C=1.0)...[hprobes] Layers: 42  |  Features: 430,080
+CETT extraction:   0%|          | 0/5 [00:00<?, ?it/s]CETT extraction:  20%|██        | 1/5 [00:42<02:51, 42.78s/it]CETT extraction:  40%|████      | 2/5 [01:22<02:02, 40.74s/it]CETT extraction:  60%|██████    | 3/5 [02:01<01:19, 39.91s/it]CETT extraction:  80%|████████  | 4/5 [02:36<00:38, 38.14s/it]CETT extraction: 100%|██████████| 5/5 [03:12<00:00, 37.54s/it]CETT extraction: 100%|██████████| 5/5 [03:12<00:00, 38.58s/it]
+[hprobes] Valid: 5  |  Accuracy: 1.000
+  WARNING: only 5 valid samples — probe may be unreliable.
+[hprobes] Single-class training data — no H-Neurons found.
+ done
+  H-Neurons:   0  (0.000‰ of all features)
+  Accuracy:    1.000
+  Layers:      {}
+
+  Scoring...
+  AUROC:           n/a
+  Random baseline: n/a
+  AUROC gap:       n/a
+  Balanced acc:    n/a
+
+  Causal validation (alpha → accuracy):
+[hprobes] No H-Neurons found — skipping causal validation.
+
+  Saved → /home/admina/hprobes_medgemma2_smoke.json  +  hprobes_medgemma2_smoke.pkl
+────────────────────────────────────────────────────────────────────
+

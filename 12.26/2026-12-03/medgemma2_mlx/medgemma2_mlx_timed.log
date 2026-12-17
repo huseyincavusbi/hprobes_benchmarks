@@ -1,0 +1,22 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 1786.03it/s]
+/Volumes/game/mlx-env/lib/python3.12/site-packages/transformers/audio_utils.py:860: UserWarning: At least one mel filter has all zero values. The value for `num_mel_filters` (128) may be set too high. Or, the value for `num_frequency_bins` (257) may be set too low.
+  warnings.warn(
+2
+        9.30 real         1.66 user         2.05 sys
+          3518103552  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              422179  page reclaims
+                 459  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  22  messages sent
+                  58  messages received
+                   0  signals received
+                5527  voluntary context switches
+               16529  involuntary context switches
+         34176047317  instructions retired
+         15568553576  cycles elapsed
+          6192796784  peak memory footprint

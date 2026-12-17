@@ -1,0 +1,51 @@
+  Command:     hprobes run --model google/gemma-3-27b-it --data /ephemeral/data/triviaqa/train.parquet --samples 100 --batch-size 4 --gen-batch-size 4 --consistency-samples 1 --max-new-tokens 32 --attn-implementation eager --dtype bfloat16 --l1-c 1.0 --seed 42 --top-k 5000 --causal-samples 20 --out09:13:26   Command:     hprobes run --model google/gemma-3-27b-it --data /ephemeral/data/triviaqa/train.parquet --samples 100 --batch-size 4 --gen-batch-size 4 --consistenc done
+  Faithful:  59 samples → /ephemeral/cotlab_runs/hprobes_27b_triviaqa_smoke.faithful.responses.jsonl
+  Hallucinatory:  41 samples → /ephemeral/cotlab_runs/hprobes_27b_triviaqa_smoke.hallucinatory.responses.jsonl
+  Balanced: 41 faithful + 41 hallucinatory = 82 total
+  Consistent:  82 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 62  |  Features: 1,333,248  |  Mode: H-Neuron (dual-span)
+[hprobes] Valid: 82  |  Accuracy: 0.500
+[hprobes] H-Neurons: 0  |  Ratio: 0.000‰
+ done
+  H-Neurons:   0  (0.000‰ of all features)
+  Accuracy:    0.500
+  Layers:      {}
+
+  Scoring...
+  AUROC:           0.736
+  Random baseline: n/a
+  AUROC gap:       n/a
+  Balanced acc:    0.500
+
+  Causal validation: no H-Neurons found
+
+  Saved → /ephemeral/cotlab_runs/hprobes_27b_triviaqa_smoke.json  +  hprobes_27b_triviaqa_smoke.pkl
+01/1247 [00:00<00:08, 136.57it/s]Loading weights:   9%|▉         | 117/1247 [00:01<00:07, 142.98it/s]Loading weights:  11%|█         | 133/1247 [00:01<00:08, 131.01it/s]Loading weights:  12%|█▏        | 147/1247 [00:01<00:08, 122.95it/s]Loading weights:  13%|█▎        | 161/1247 [00:01<00:09, 118.83it/s]Loading weights:  14%|█▍        | 174/1247 [00:01<00:08, 119.88it/s]Loading weights:  15%|█▍        | 187/1247 [00:01<00:08, 121.37it/s]Loading weights:  16%|█▌        | 200/1247 [00:01<00:08, 122.54it/s]Loading weights:  17%|█▋        | 213/1247 [00:01<00:08, 122.49it/s]Loading weights:  18%|█▊        | 226/1247 [00:01<00:08, 123.18it/s]Loading weights:  19%|█▉        | 239/1247 [00:02<00:08, 121.92it/s]Loading weights:  21%|██        | 256/1247 [00:02<00:07, 133.69it/s]Loading weights:  22%|██▏       | 276/1247 [00:02<00:06, 145.07it/s]Loading weights:  23%|██▎       | 291/1247 [00:02<00:07, 133.83it/s]Loading weights:  25%|██▌       | 315/1247 [00:02<00:06, 152.46it/s]Loading weights:  27%|██▋       | 331/1247 [00:02<00:06, 137.67it/s]Loading weights:  28%|██▊       | 351/1247 [00:02<00:05, 152.81it/s]Loading weights:  29%|██▉       | 367/1247 [00:02<00:05, 149.78it/s]Loading weights:  31%|███       | 383/1247 [00:03<00:06, 139.73it/s]Loading weights:  32%|███▏      | 404/1247 [00:03<00:05, 157.54it/s]Loading weights:  34%|███▍      | 421/1247 [00:03<00:05, 138.91it/s]Loading weights:  36%|███▌      | 443/1247 [00:03<00:05, 158.57it/s]Loading weights:  37%|███▋      | 460/1247 [00:03<00:05, 140.31it/s]Loading weights:  39%|███▊      | 481/1247 [00:03<00:04, 157.06it/s]Loading weights:  40%|███▉      | 498/1247 [00:03<00:05, 147.38it/s]Loading weights:  41%|████      | 514/1247 [00:03<00:05, 146.51it/s]Loading weights:  43%|████▎     | 534/1247 [00:03<00:04, 159.77it/s]Loading weights:  44%|████▍     | 551/1247 [00:04<00:04, 140.41it/s]Loading weights:  46%|████▌     | 569/1247 [00:04<00:04, 149.87it/s]Loading weights:  47%|████▋     | 585/1247 [00:04<00:04, 145.01it/s]Loading weights:  48%|████▊     | 600/1247 [00:04<00:04, 142.69it/s]Loading weights:  49%|████▉     | 615/1247 [00:04<00:05, 121.55it/s]Loading weights:  50%|█████     | 628/1247 [00:04<00:05, 122.78it/s]Loading weights:  51%|█████▏    | 642/1247 [00:04<00:05, 120.12it/s]Loading weights:  53%|█████▎    | 663/1247 [00:04<00:04, 142.90it/s]Loading weights:  54%|█████▍    | 678/1247 [00:05<00:04, 139.98it/s]Loading weights:  56%|█████▌    | 693/1247 [00:05<00:03, 139.07it/s]Loading weights:  57%|█████▋    | 708/1247 [00:05<00:03, 137.68it/s]Loading weights:  58%|█████▊    | 724/1247 [00:05<00:03, 143.65it/s]Loading weights:  60%|█████▉    | 744/1247 [00:05<00:03, 150.81it/s]Loading weights:  61%|██████    | 760/1247 [00:05<00:03, 140.05it/s]Loading weights:  63%|██████▎   | 781/1247 [00:05<00:02, 158.43it/s]Loading weights:  64%|██████▍   | 798/1247 [00:05<00:03, 136.58it/s]Loading weights:  85%|████████▌ | 1065/1247 [00:06<00:00, 765.90it/s]Loading weights: 100%|██████████| 1247/1247 [00:06<00:00, 204.84it/s]
+09:13:37 Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2209.56it/s]
+09:13:37 Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 2321.14it/s]
+09:13:37  done
+09:14:29 Consistency filtering:   0%|          | 0/25 [00:00<?, ?it/s]Consistency filtering:   4%|▍         | 1/25 [00:02<01:00,  2.53s/it]Consistency filtering:   8%|▊         | 2/25 [00:04<00:51,  2.23s/it]Consistency filtering:  12%|█▏        | 3/25 [00:06<00:47,  2.14s/it]Consistency filtering:  16%|█▌        | 4/25 [00:08<00:44,  2.10s/it]Consistency filtering:  20%|██        | 5/25 [00:10<00:43,  2.15s/it]Consistency filtering:  24%|██▍       | 6/25 [00:12<00:40,  2.11s/it]Consistency filtering:  28%|██▊       | 7/25 [00:14<00:37,  2.09s/it]Consistency filtering:  32%|███▏      | 8/25 [00:16<00:35,  2.07s/it]Consistency filtering:  36%|███▌      | 9/25 [00:18<00:32,  2.06s/it]Consistency filtering:  40%|████      | 10/25 [00:21<00:30,  2.05s/it]Consistency filtering:  44%|████▍     | 11/25 [00:23<00:28,  2.04s/it]Consistency filtering:  48%|████▊     | 12/25 [00:25<00:26,  2.04s/it]Consistency filtering:  52%|█████▏    | 13/25 [00:27<00:24,  2.04s/it]Consistency filtering:  56%|█████▌    | 14/25 [00:29<00:22,  2.04s/it]Consistency filtering:  60%|██████    | 15/25 [00:31<00:20,  2.04s/it]Consistency filtering:  64%|██████▍   | 16/25 [00:33<00:18,  2.03s/it]Consistency filtering:  68%|██████▊   | 17/25 [00:35<00:16,  2.03s/it]Consistency filtering:  72%|███████▏  | 18/25 [00:37<00:14,  2.03s/it]Consistency filtering:  76%|███████▌  | 19/25 [00:39<00:12,  2.03s/it]Consistency filtering:  80%|████████  | 20/25 [00:41<00:10,  2.03s/it]Consistency filtering:  84%|████████▍ | 21/25 [00:43<00:08,  2.03s/it]Consistency filtering:  88%|████████▊ | 22/25 [00:45<00:06,  2.03s/it]Consistency filtering:  92%|█████████▏| 23/25 [00:47<00:04,  2.03s/it]Consistency filtering:  96%|█████████▌| 24/25 [00:49<00:02,  2.03s/it]Consistency filtering: 100%|██████████| 25/25 [00:51<00:00,  2.03s/it]Consistency filtering: 100%|██████████| 25/25 [00:51<00:00,  2.06s/it]
+09:14:29   Faithful:  59 samples → /ephemeral/cotlab_runs/hprobes_27b_triviaqa_smoke.faithful.responses.jsonl
+09:14:29   Hallucinatory:  41 samples → /ephemeral/cotlab_runs/hprobes_27b_triviaqa_smoke.hallucinatory.responses.jsonl
+09:14:29   Balanced: 41 faithful + 41 hallucinatory = 82 total
+09:14:29   Consistent:  82 samples after filtering
+09:14:29   Fitting (l1_C=1.0)...[hprobes] Layers: 62  |  Features: 1,333,248  |  Mode: H-Neuron (dual-span)
+09:14:34 CETT extraction (responses):   0%|          | 0/82 [00:00<?, ?it/s]CETT extraction (responses):   5%|▍         | 4/82 [00:00<00:12,  6.48it/s]CETT extraction (responses):  10%|▉         | 8/82 [00:00<00:07, 10.48it/s]CETT extraction (responses):  15%|█▍        | 12/82 [00:01<00:05, 12.93it/s]CETT extraction (responses):  20%|█▉        | 16/82 [00:01<00:04, 14.68it/s]CETT extraction (responses):  24%|██▍       | 20/82 [00:01<00:03, 15.70it/s]CETT extraction (responses):  29%|██▉       | 24/82 [00:01<00:03, 16.71it/s]CETT extraction (responses):  34%|███▍      | 28/82 [00:01<00:03, 17.14it/s]CETT extraction (responses):  39%|███▉      | 32/82 [00:02<00:02, 17.12it/s]CETT extraction (responses):  44%|████▍     | 36/82 [00:02<00:02, 17.15it/s]CETT extraction (responses):  49%|████▉     | 40/82 [00:02<00:02, 17.53it/s]CETT extraction (responses):  54%|█████▎    | 44/82 [00:02<00:02, 17.24it/s]CETT extraction (responses):  59%|█████▊    | 48/82 [00:03<00:01, 17.41it/s]CETT extraction (responses):  63%|██████▎   | 52/82 [00:03<00:01, 17.91it/s]CETT extraction (responses):  68%|██████▊   | 56/82 [00:03<00:01, 18.23it/s]CETT extraction (responses):  73%|███████▎  | 60/82 [00:03<00:01, 18.26it/s]CETT extraction (responses):  78%|███████▊  | 64/82 [00:03<00:00, 18.36it/s]CETT extraction (responses):  83%|████████▎ | 68/82 [00:04<00:00, 18.45it/s]CETT extraction (responses):  88%|████████▊ | 72/82 [00:04<00:00, 18.74it/s]CETT extraction (responses):  93%|█████████▎| 76/82 [00:04<00:00, 18.76it/s]CETT extraction (responses):  98%|█████████▊| 80/82 [00:04<00:00, 18.72it/s]CETT extraction (responses): 100%|██████████| 82/82 [00:04<00:00, 17.16it/s]
+09:14:34 [hprobes] Valid: 82  |  Accuracy: 0.500
+09:14:34 [hprobes] H-Neurons: 0  |  Ratio: 0.000‰
+09:14:34  done
+09:14:34   H-Neurons:   0  (0.000‰ of all features)
+09:14:34   Accuracy:    0.500
+09:14:34   Layers:      {}
+09:14:34 
+09:14:34   Scoring...
+09:14:34   AUROC:           0.736
+09:14:34   Random baseline: n/a
+09:14:34   AUROC gap:       n/a
+09:14:34   Balanced acc:    0.500
+09:14:34 
+09:14:34   Causal validation: no H-Neurons found
+09:14:34 
+09:14:34   Saved → /ephemeral/cotlab_runs/hprobes_27b_triviaqa_smoke.json  +  hprobes_27b_triviaqa_smoke.pkl
+09:14:34 ────────────────────────────────────────────────────────────────────
+09:14:34 
