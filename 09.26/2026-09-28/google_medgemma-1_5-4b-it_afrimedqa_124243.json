@@ -1,0 +1,116 @@
+{
+  "saved_at": "2026-09-28T12:47:35.018342+00:00",
+  "model": "google/medgemma-1.5-4b-it",
+  "dataset": "afrimedqa.parquet",
+  "n_samples": 250,
+  "fit": {
+    "n_h_neurons": 1,
+    "neuron_ratio_permille": 0.0028722426470588233,
+    "accuracy": 0.608,
+    "layer_distribution": {
+      "23": 1
+    },
+    "h_neurons": [
+      [
+        23,
+        9459
+      ]
+    ]
+  },
+  "metadata": {
+    "model_name": "google/medgemma-1.5-4b-it",
+    "n_layers": 34,
+    "intermediate_dim": 10240,
+    "total_features": 348160
+  },
+  "score": {
+    "auroc": 0.7266666666666667,
+    "balanced_accuracy": 0.525,
+    "random_baseline_auroc": 0.5,
+    "random_baseline_balanced_accuracy": 0.5,
+    "auroc_gap": 0.22666666666666668,
+    "n_h_neurons": 1,
+    "neuron_ratio_permille": 0.0028722426470588233,
+    "threshold": 0.3812570497211721
+  },
+  "causal_validation": {
+    "0.0": 0.6,
+    "0.5": 0.6,
+    "1.0": 0.6,
+    "1.5": 0.6,
+    "2.0": 0.6
+  },
+  "config": {
+    "h_neurons": [
+      [
+        23,
+        9459
+      ]
+    ],
+    "layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "intermediate_dim": 10240,
+    "n_features": 348160,
+    "l1_C": 1.0,
+    "top_k": 0,
+    "top_k_auto": true,
+    "top_k_reason": {
+      "top_k_auto": true,
+      "top_k_resolved": 0,
+      "available_bytes": 9853202432,
+      "budget_bytes": 7114971545,
+      "cett_bytes": 348160000,
+      "overhead_bytes": 419430400,
+      "safety": 0.8,
+      "n_fits": 1,
+      "n_rows": 200,
+      "n_valid": 250,
+      "capped_all_features": true
+    },
+    "layer_stride": 1,
+    "seed": 42,
+    "max_tokens": 1024,
+    "answer_cue": "\n\nAnswer:",
+    "threshold": 0.3812570497211721,
+    "n_consistency": 1,
+    "clf_classes": [
+      0,
+      1
+    ]
+  },
+  "predictions_file": "google_medgemma-1_5-4b-it_afrimedqa_124243.predictions.jsonl"
+}

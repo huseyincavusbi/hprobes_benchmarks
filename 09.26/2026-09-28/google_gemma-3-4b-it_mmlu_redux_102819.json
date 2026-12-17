@@ -1,0 +1,159 @@
+{
+  "saved_at": "2026-09-28T10:50:45.063950+00:00",
+  "model": "google/gemma-3-4b-it",
+  "dataset": "mmlu_redux.parquet",
+  "n_samples": 1000,
+  "fit": {
+    "n_h_neurons": 6,
+    "neuron_ratio_permille": 0.017233455882352942,
+    "accuracy": 0.532,
+    "layer_distribution": {
+      "23": 1,
+      "19": 2,
+      "32": 1,
+      "18": 1,
+      "26": 1
+    },
+    "h_neurons": [
+      [
+        23,
+        9459
+      ],
+      [
+        19,
+        8622
+      ],
+      [
+        19,
+        8750
+      ],
+      [
+        32,
+        3952
+      ],
+      [
+        18,
+        3907
+      ],
+      [
+        26,
+        705
+      ]
+    ]
+  },
+  "metadata": {
+    "model_name": "google/gemma-3-4b-it",
+    "n_layers": 34,
+    "intermediate_dim": 10240,
+    "total_features": 348160
+  },
+  "score": {
+    "auroc": 0.7478924126856683,
+    "balanced_accuracy": 0.6782416700120433,
+    "random_baseline_auroc": 0.5,
+    "random_baseline_balanced_accuracy": 0.5,
+    "auroc_gap": 0.2478924126856683,
+    "n_h_neurons": 6,
+    "neuron_ratio_permille": 0.017233455882352942,
+    "threshold": 0.41443974940802736
+  },
+  "causal_validation": {
+    "0.0": 0.535,
+    "0.5": 0.525,
+    "1.0": 0.53,
+    "1.5": 0.53,
+    "2.0": 0.51
+  },
+  "config": {
+    "h_neurons": [
+      [
+        23,
+        9459
+      ],
+      [
+        19,
+        8622
+      ],
+      [
+        19,
+        8750
+      ],
+      [
+        32,
+        3952
+      ],
+      [
+        18,
+        3907
+      ],
+      [
+        26,
+        705
+      ]
+    ],
+    "layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "intermediate_dim": 10240,
+    "n_features": 348160,
+    "l1_C": 1.0,
+    "top_k": 160264,
+    "top_k_auto": true,
+    "top_k_reason": {
+      "top_k_auto": true,
+      "top_k_resolved": 160264,
+      "available_bytes": 8675651584,
+      "budget_bytes": 5128450867,
+      "cett_bytes": 1392640000,
+      "overhead_bytes": 419430400,
+      "safety": 0.8,
+      "n_fits": 1,
+      "n_rows": 800,
+      "n_valid": 1000,
+      "capped_all_features": false
+    },
+    "layer_stride": 1,
+    "seed": 42,
+    "max_tokens": 1024,
+    "answer_cue": "\n\nAnswer:",
+    "threshold": 0.41443974940802736,
+    "n_consistency": 1,
+    "clf_classes": [
+      0,
+      1
+    ]
+  }
+}

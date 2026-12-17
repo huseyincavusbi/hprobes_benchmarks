@@ -1,0 +1,142 @@
+{
+  "saved_at": "2026-09-28T09:55:41.168676+00:00",
+  "model": "google/medgemma-1.5-4b-it",
+  "dataset": "medqa.parquet",
+  "n_samples": 1000,
+  "fit": {
+    "n_h_neurons": 4,
+    "neuron_ratio_permille": 0.011488970588235293,
+    "accuracy": 0.563,
+    "layer_distribution": {
+      "16": 1,
+      "32": 1,
+      "23": 1,
+      "28": 1
+    },
+    "h_neurons": [
+      [
+        16,
+        4146
+      ],
+      [
+        32,
+        7173
+      ],
+      [
+        23,
+        9459
+      ],
+      [
+        28,
+        8563
+      ]
+    ]
+  },
+  "metadata": {
+    "model_name": "google/medgemma-1.5-4b-it",
+    "n_layers": 34,
+    "intermediate_dim": 10240,
+    "total_features": 348160
+  },
+  "score": {
+    "auroc": 0.6979961346760247,
+    "balanced_accuracy": 0.6745498931949954,
+    "random_baseline_auroc": 0.5,
+    "random_baseline_balanced_accuracy": 0.5,
+    "auroc_gap": 0.19799613467602473,
+    "n_h_neurons": 4,
+    "neuron_ratio_permille": 0.011488970588235293,
+    "threshold": 0.47915084337037633
+  },
+  "causal_validation": {
+    "0.0": 0.58,
+    "0.5": 0.575,
+    "1.0": 0.565,
+    "1.5": 0.56,
+    "2.0": 0.56
+  },
+  "config": {
+    "h_neurons": [
+      [
+        16,
+        4146
+      ],
+      [
+        32,
+        7173
+      ],
+      [
+        23,
+        9459
+      ],
+      [
+        28,
+        8563
+      ]
+    ],
+    "layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "intermediate_dim": 10240,
+    "n_features": 348160,
+    "l1_C": 1.0,
+    "top_k": 160020,
+    "top_k_auto": true,
+    "top_k_reason": {
+      "top_k_auto": true,
+      "top_k_resolved": 160020,
+      "available_bytes": 8665923584,
+      "budget_bytes": 5120668467,
+      "cett_bytes": 1392640000,
+      "overhead_bytes": 419430400,
+      "safety": 0.8,
+      "n_fits": 1,
+      "n_rows": 800,
+      "n_valid": 1000,
+      "capped_all_features": false
+    },
+    "layer_stride": 1,
+    "seed": 42,
+    "max_tokens": 1024,
+    "answer_cue": "\n\nAnswer:",
+    "threshold": 0.47915084337037633,
+    "n_consistency": 1,
+    "clf_classes": [
+      0,
+      1
+    ]
+  }
+}
