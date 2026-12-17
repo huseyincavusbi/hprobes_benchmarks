@@ -1,0 +1,38 @@
+  Command:     hprobes run --model Qwen/Qwen3.8-27B --data /home/ubuntu/data/bioasq/train.parquet --samples 2000 --gen-batch-size 16 --consistency-samples 10 --max-new-tokens 40 --top-k 1000000 --l1-c 1 --l2 --stability --correlation --random-baseline --device cuda --dtype bfloat16 --seed 42 --batch-size 32
+  Mode:        open-ended (consistency)
+  Dataset:     train.parquet  (2000 samples)
+  Loading Qwen/Qwen3.8-27B... done
+  Faithful:  454 samples → results/2026-10-08/Qwen_Qwen3_8-27B_train_105442.faithful.responses.jsonl
+  Hallucinatory:  485 samples → results/2026-10-08/Qwen_Qwen3_8-27B_train_105442.hallucinatory.responses.jsonl
+  Mixed:  1061 samples → results/2026-10-08/Qwen_Qwen3_8-27B_train_105442.mixed.responses.jsonl
+  Balanced: 454 faithful + 454 hallucinatory = 908 total
+  Consistent:  908 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 64  |  Features: 1,114,112  |  Mode: H-Neuron (dual-span)
+[hprobes] Valid: 908  |  Accuracy: 0.500
+[hprobes] H-Neurons: 9  |  Ratio: 0.008‰
+[hprobes] Top layers: [(56, 2), (35, 2), (62, 1), (39, 1), (22, 1)]
+ done
+  H-Neurons:   9  (0.008‰ of all features)
+  Accuracy:    0.500
+  Layers:      {2: 1, 22: 1, 35: 2, 39: 1, 56: 2, 58: 1, 62: 1}
+
+  Scoring...
+[hprobes] AUROC: 0.971  |  Random: 0.500  |  Gap: +0.471
+  AUROC:           0.971
+  Random baseline: 0.500
+  AUROC gap:      +0.471
+  Balanced acc:    0.907
+
+  Causal validation (α → correctness rate, n=100):
+    α=0.0 → 0.500  ← suppression
+    α=1.0 → 0.500  ← baseline
+    α=2.0 → 0.480  ← amplification
+
+  McNemar test (α=0 vs α=1): b=2, c=2, p=1.0000 (not significant)
+
+  Random baseline (9 random neurons):
+    α=0.0 → 0.480
+    α=1.0 → 0.480
+    α=2.0 → 0.490
+
+  Saved → results/2026-10-08/Qwen_Qwen3_8-27B_train_105442.json  +  Qwen_Qwen3_8-27B_train_105442.pkl

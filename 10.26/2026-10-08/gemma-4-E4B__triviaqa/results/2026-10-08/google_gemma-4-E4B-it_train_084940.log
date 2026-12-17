@@ -1,0 +1,26 @@
+  Command:     hprobes run --model google/gemma-4-E4B-it --data /home/ubuntu/data/triviaqa/train.parquet --samples 2000 --gen-batch-size 8 --consistency-samples 10 --max-new-tokens 40 --top-k 0 --l1-c 1 --l2 --stability --correlation --random-baseline --device cuda --dtype bfloat16 --seed 42 --batch-size 8
+  Mode:        open-ended (consistency)
+  Dataset:     train.parquet  (2000 samples)
+  Loading google/gemma-4-E4B-it... done
+  Faithful:  1 samples → results/2026-10-08/google_gemma-4-E4B-it_train_084940.faithful.responses.jsonl
+  Hallucinatory:  1972 samples → results/2026-10-08/google_gemma-4-E4B-it_train_084940.hallucinatory.responses.jsonl
+  Mixed:  27 samples → results/2026-10-08/google_gemma-4-E4B-it_train_084940.mixed.responses.jsonl
+  Balanced: 1 faithful + 1 hallucinatory = 2 total
+  Consistent:  2 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 42  |  Features: 430,080  |  Mode: H-Neuron (dual-span)
+[hprobes] Valid: 2  |  Accuracy: 0.500
+[hprobes] H-Neurons: 0  |  Ratio: 0.000‰
+ done
+  H-Neurons:   0  (0.000‰ of all features)
+  Accuracy:    0.500
+  Layers:      {}
+
+  Scoring...
+  AUROC:           nan
+  Random baseline: n/a
+  AUROC gap:       n/a
+  Balanced acc:    1.000
+
+  Causal validation: no H-Neurons found
+
+  Saved → results/2026-10-08/google_gemma-4-E4B-it_train_084940.json  +  google_gemma-4-E4B-it_train_084940.pkl

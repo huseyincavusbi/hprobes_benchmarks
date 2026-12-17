@@ -1,0 +1,38 @@
+  Command:     hprobes run --model google/medgemma-27b-it --data /home/ubuntu/data/bioasq/train.parquet --samples 2000 --gen-batch-size 16 --consistency-samples 10 --max-new-tokens 40 --top-k 1000000 --l1-c 1 --l2 --correlation --random-baseline --device cuda --dtype bfloat16 --seed 42 --batch-size 16
+  Mode:        open-ended (consistency)
+  Dataset:     train.parquet  (2000 samples)
+  Loading google/medgemma-27b-it... done
+  Faithful:  842 samples → results/2026-10-08/google_medgemma-27b-it_train_112900.faithful.responses.jsonl
+  Hallucinatory:  628 samples → results/2026-10-08/google_medgemma-27b-it_train_112900.hallucinatory.responses.jsonl
+  Mixed:  530 samples → results/2026-10-08/google_medgemma-27b-it_train_112900.mixed.responses.jsonl
+  Balanced: 628 faithful + 628 hallucinatory = 1256 total
+  Consistent:  1256 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 62  |  Features: 1,333,248  |  Mode: H-Neuron (dual-span)
+[hprobes] Valid: 1256  |  Accuracy: 0.500
+[hprobes] H-Neurons: 12  |  Ratio: 0.009‰
+[hprobes] Top layers: [(11, 3), (43, 2), (19, 1), (39, 1), (44, 1)]
+ done
+  H-Neurons:   12  (0.009‰ of all features)
+  Accuracy:    0.500
+  Layers:      {11: 3, 12: 1, 19: 1, 34: 1, 37: 1, 39: 1, 41: 1, 43: 2, 44: 1}
+
+  Scoring...
+[hprobes] AUROC: 0.959  |  Random: 0.500  |  Gap: +0.459
+  AUROC:           0.959
+  Random baseline: 0.500
+  AUROC gap:      +0.459
+  Balanced acc:    0.893
+
+  Causal validation (α → correctness rate, n=100):
+    α=0.0 → 0.520  ← suppression
+    α=1.0 → 0.550  ← baseline
+    α=2.0 → 0.560  ← amplification
+
+  McNemar test (α=0 vs α=1): b=1, c=4, p=0.3750 (not significant)
+
+  Random baseline (12 random neurons):
+    α=0.0 → 0.560
+    α=1.0 → 0.550
+    α=2.0 → 0.560
+
+  Saved → results/2026-10-08/google_medgemma-27b-it_train_112900.json  +  google_medgemma-27b-it_train_112900.pkl

@@ -1,0 +1,38 @@
+  Command:     hprobes run --model Qwen/Qwen3.5-9B --data /home/ubuntu/data/triviaqa/train.parquet --samples 2000 --gen-batch-size 8 --l1-c 1 --top-k 0 --l2 --stability --correlation --random-baseline --consistency-samples 10 --max-new-tokens 40 --device cuda --dtype bfloat16 --seed 42 --batch-size 8 --output /home/ubuntu/results/qwen3.5-9B__triviaqa
+  Mode:        open-ended (consistency)
+  Dataset:     train.parquet  (2000 samples)
+  Loading Qwen/Qwen3.5-9B... done
+  Faithful:  160 samples → /home/ubuntu/results/qwen3.faithful.responses.jsonl
+  Hallucinatory:  819 samples → /home/ubuntu/results/qwen3.hallucinatory.responses.jsonl
+  Mixed:  1021 samples → /home/ubuntu/results/qwen3.mixed.responses.jsonl
+  Balanced: 160 faithful + 160 hallucinatory = 320 total
+  Consistent:  320 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 32  |  Features: 393,216  |  Mode: H-Neuron (dual-span)
+[hprobes] Valid: 320  |  Accuracy: 0.500
+[hprobes] H-Neurons: 1  |  Ratio: 0.003‰
+[hprobes] Top layers: [(2, 1)]
+ done
+  H-Neurons:   1  (0.003‰ of all features)
+  Accuracy:    0.500
+  Layers:      {2: 1}
+
+  Scoring...
+[hprobes] AUROC: 0.833  |  Random: 0.500  |  Gap: +0.333
+  AUROC:           0.833
+  Random baseline: 0.500
+  AUROC gap:      +0.333
+  Balanced acc:    0.766
+
+  Causal validation (α → correctness rate, n=100):
+    α=0.0 → 0.410  ← suppression
+    α=1.0 → 0.410  ← baseline
+    α=2.0 → 0.420  ← amplification
+
+  McNemar test (α=0 vs α=1): b=6, c=6, p=1.0000 (not significant)
+
+  Random baseline (1 random neurons):
+    α=0.0 → 0.380
+    α=1.0 → 0.430
+    α=2.0 → 0.420
+
+  Saved → /home/ubuntu/results/qwen3.json  +  qwen3.pkl

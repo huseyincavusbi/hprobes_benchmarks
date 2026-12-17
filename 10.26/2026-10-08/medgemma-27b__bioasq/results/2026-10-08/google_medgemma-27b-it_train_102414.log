@@ -1,0 +1,4 @@
+  Command:     hprobes run --model google/medgemma-27b-it --data /home/ubuntu/data/bioasq/train.parquet --samples 2000 --gen-batch-size 8 --consistency-samples 10 --max-new-tokens 40 --top-k 1000000 --l1-c 1 --l2 --stability --correlation --random-baseline --device cuda --dtype bfloat16 --seed 42 --batch-size 32
+  Mode:        open-ended (consistency)
+  Dataset:     train.parquet  (2000 samples)
+  Loading google/medgemma-27b-it...

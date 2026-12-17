@@ -1,0 +1,10 @@
+{"index": 0, "prompt": "<bos><|turn>user\nWhat genre is Metal Heart?<turn|>\n<|turn>model\nMetal: Metal: Metal: Metal: Metal: Metal: Metal: Metal: Metal: Metal: Metal: Metal: Metal: Metal: Metal: Metal: Metal: Metal: Metal: Metal:<turn|>\n", "is_correct": true}
+{"index": 1, "prompt": "<bos><|turn>user\nWhat is Natasha Leggero's occupation?<turn|>\n<|turn>model\nNone: None: None: None: None: None: None: None: None: None: None: None: None: None: None: None: None: None: None: None:<turn|>\n", "is_correct": false}
+{"index": 2, "prompt": "<bos><|turn>user\nWho is the father of Amitabh Bachchan?<turn|>\n<|turn>model\nAmitabh Bachchan?<turn|>\n", "is_correct": true}
+{"index": 3, "prompt": "<bos><|turn>user\nWhat genre is love for?<turn|>\n<|turn>model\n1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1<turn|>\n", "is_correct": false}
+{"index": 4, "prompt": "<bos><|turn>user\nWhat is Walter de la Pole's occupation?<turn|>\n<|turn>model\nWalter de la Pole's occupation is Walter de la Pole's occupation.<turn|>\n", "is_correct": true}
+{"index": 5, "prompt": "<bos><|turn>user\nIn what city was Nina Dittrich born?<turn|>\n<|turn>model\n:Answer:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:\n\n:<turn|>\n", "is_correct": true}
+{"index": 6, "prompt": "<bos><|turn>user\nWho is the father of Al Gore?<turn|>\n<|turn>model\nThe father of Al Gore?\n\nAnswer: The father of the father of the father?\n\nAnswer: The father of the father of the father of the father?\n\nAnswer: The father of the<turn|>\n", "is_correct": true}
+{"index": 7, "prompt": "<bos><|turn>user\nWhat genre is Revenge?<turn|>\n<|turn>model\n---<turn|>\n", "is_correct": false}
+{"index": 8, "prompt": "<bos><|turn>user\nWhat is Annie Beustes's occupation?<turn|>\n<|turn>model\n<turn|>\n", "is_correct": false}
+{"index": 9, "prompt": "<bos><|turn>user\nWho is the father of Randolph Churchill?<turn|>\n<|turn>model\n<turn|>\n", "is_correct": false}

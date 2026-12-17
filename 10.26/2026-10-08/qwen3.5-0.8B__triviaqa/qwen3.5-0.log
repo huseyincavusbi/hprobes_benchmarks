@@ -1,0 +1,26 @@
+  Command:     hprobes run --model Qwen/Qwen3.5-0.8B --data /home/ubuntu/data/triviaqa/train.parquet --samples 2000 --gen-batch-size 8 --l1-c 1 --top-k 0 --l2 --stability --correlation --random-baseline --consistency-samples 10 --max-new-tokens 40 --device cuda --dtype bfloat16 --seed 42 --batch-size 8 --output /home/ubuntu/results/qwen3.5-0.8B__triviaqa
+  Mode:        open-ended (consistency)
+  Dataset:     train.parquet  (2000 samples)
+  Loading Qwen/Qwen3.5-0.8B... done
+  Faithful:  19 samples → /home/ubuntu/results/qwen3.5-0.faithful.responses.jsonl
+  Hallucinatory:  1508 samples → /home/ubuntu/results/qwen3.5-0.hallucinatory.responses.jsonl
+  Mixed:  473 samples → /home/ubuntu/results/qwen3.5-0.mixed.responses.jsonl
+  Balanced: 19 faithful + 19 hallucinatory = 38 total
+  Consistent:  38 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 24  |  Features: 86,016  |  Mode: H-Neuron (dual-span)
+[hprobes] Valid: 38  |  Accuracy: 0.500
+[hprobes] H-Neurons: 0  |  Ratio: 0.000‰
+ done
+  H-Neurons:   0  (0.000‰ of all features)
+  Accuracy:    0.500
+  Layers:      {}
+
+  Scoring...
+  AUROC:           0.562
+  Random baseline: n/a
+  AUROC gap:       n/a
+  Balanced acc:    0.500
+
+  Causal validation: no H-Neurons found
+
+  Saved → /home/ubuntu/results/qwen3.5-0.json  +  qwen3.5-0.pkl

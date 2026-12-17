@@ -1,0 +1,2 @@
+{"index": 0, "prompt": "<bos><|turn>user\nOn which river is the USA's highest concrete dam?<turn|>\n<|turn>model\n<turn|>\n", "is_correct": false}
+{"index": 1, "prompt": "<bos><|turn>user\nWhat letter appears on the computer screen when you are using Microsoft Internet Explorer?<turn|>\n<|turn>model\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:<turn|>\n", "is_correct": true}

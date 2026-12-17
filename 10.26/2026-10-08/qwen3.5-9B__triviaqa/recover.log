@@ -1,0 +1,36 @@
+
+hprobes v0.11.0  |  model: Qwen/Qwen3.5-9B  |  samples: -1  |  mode: responses
+────────────────────────────────────────────────────────────────────
+  Dataset:     balanced.jsonl  (320 samples)
+  Keys:        question='question'  response='_response'  answer_tokens='__none__'  label='_judge'
+  Aggregation: mean
+  Loading Qwen/Qwen3.5-9B...Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:   0%|          | 1/427 [00:00<01:20,  5.27it/s]Loading weights:   0%|          | 2/427 [00:00<01:32,  4.58it/s]Loading weights:   7%|▋         | 29/427 [00:00<00:05, 76.41it/s]Loading weights:  12%|█▏        | 53/427 [00:00<00:03, 121.14it/s]Loading weights:  19%|█▉        | 82/427 [00:00<00:02, 164.33it/s]Loading weights:  25%|██▍       | 106/427 [00:00<00:01, 183.56it/s]Loading weights:  31%|███▏      | 134/427 [00:00<00:01, 203.36it/s]Loading weights:  37%|███▋      | 157/427 [00:01<00:01, 206.70it/s]Loading weights:  44%|████▎     | 186/427 [00:01<00:01, 224.19it/s]Loading weights:  49%|████▉     | 210/427 [00:01<00:00, 226.51it/s]Loading weights:  56%|█████▌    | 240/427 [00:01<00:00, 241.06it/s]Loading weights:  62%|██████▏   | 265/427 [00:01<00:00, 238.45it/s]Loading weights:  68%|██████▊   | 291/427 [00:01<00:00, 241.13it/s]Loading weights:  74%|███████▍  | 316/427 [00:01<00:00, 241.47it/s]Loading weights:  81%|████████  | 346/427 [00:01<00:00, 242.98it/s]Loading weights:  87%|████████▋ | 371/427 [00:01<00:00, 236.62it/s]Loading weights:  93%|█████████▎| 399/427 [00:02<00:00, 244.73it/s]Loading weights:  99%|█████████▉| 424/427 [00:02<00:00, 235.42it/s]Loading weights: 100%|██████████| 427/427 [00:02<00:00, 196.72it/s]
+ done
+  Fitting (l1_C=1.0)...[hprobes] Layers: 32  |  Features: 393,216  |  Mode: H-Neuron (dual-span)
+CETT extraction (responses):   0%|          | 0/320 [00:00<?, ?it/s]CETT extraction (responses):  25%|██▌       | 80/320 [00:00<00:00, 799.76it/s]CETT extraction (responses):  60%|██████    | 192/320 [00:00<00:00, 986.37it/s]CETT extraction (responses):  98%|█████████▊| 315/320 [00:00<00:00, 1096.18it/s]CETT extraction (responses): 100%|██████████| 320/320 [00:00<00:00, 1049.64it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[hprobes] Valid: 320  |  Accuracy: 0.500
+[hprobes] H-Neurons: 1  |  Ratio: 0.003‰
+[hprobes] Top layers: [(2, 1)]
+ done
+  H-Neurons:   1  (0.003‰ of all features)
+  Accuracy:    0.500
+  Layers:      {2: 1}
+
+  Scoring...
+[hprobes] AUROC: 0.833  |  Random: 0.500  |  Gap: +0.333
+  AUROC:           0.833
+  Random baseline: 0.500
+  AUROC gap:      +0.333
+  Balanced acc:    0.766
+
+  Causal validation (alpha → accuracy):
+    0.0 → 0.000  ← full suppression
+    0.5 → 0.000
+    1.0 → 0.000  ← baseline
+    1.5 → 0.000
+    2.0 → 0.000  ← amplification
+
+  Saved → results/2026-10-08/Qwen_Qwen3_5-9B_balanced_073421.json  +  Qwen_Qwen3_5-9B_balanced_073421.pkl
+────────────────────────────────────────────────────────────────────
+

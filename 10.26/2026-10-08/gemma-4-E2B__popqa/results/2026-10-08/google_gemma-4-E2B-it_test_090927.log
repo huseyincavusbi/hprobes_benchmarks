@@ -1,0 +1,25 @@
+  Command:     hprobes run --model google/gemma-4-E2B-it --data /home/ubuntu/data/popqa/test.parquet --samples 3000 --gen-batch-size 8 --consistency-samples 1 --max-new-tokens 40 --top-k 4000 --l1-c 1 --l2 --stability --correlation --random-baseline --device cuda --dtype bfloat16 --seed 42 --batch-size 8
+  Mode:        open-ended (consistency)
+  Dataset:     test.parquet  (3000 samples)
+  Loading google/gemma-4-E2B-it... done
+  Faithful:  5 samples → results/2026-10-08/google_gemma-4-E2B-it_test_090927.faithful.responses.jsonl
+  Hallucinatory:  2995 samples → results/2026-10-08/google_gemma-4-E2B-it_test_090927.hallucinatory.responses.jsonl
+  Balanced: 5 faithful + 5 hallucinatory = 10 total
+  Consistent:  10 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 35  |  Features: 337,920  |  Mode: H-Neuron (dual-span)
+[hprobes] Valid: 10  |  Accuracy: 0.500
+[hprobes] H-Neurons: 0  |  Ratio: 0.000‰
+ done
+  H-Neurons:   0  (0.000‰ of all features)
+  Accuracy:    0.500
+  Layers:      {}
+
+  Scoring...
+  AUROC:           0.500
+  Random baseline: n/a
+  AUROC gap:       n/a
+  Balanced acc:    0.500
+
+  Causal validation: no H-Neurons found
+
+  Saved → results/2026-10-08/google_gemma-4-E2B-it_test_090927.json  +  google_gemma-4-E2B-it_test_090927.pkl
