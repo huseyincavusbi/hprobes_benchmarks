@@ -1,0 +1,54 @@
+
+hprobes v0.13.0  |  model: google/medgemma-2-E4B-it  |  samples: 100
+────────────────────────────────────────────────────────────────────
+  Command:     hprobes run --model google/medgemma-2-E4B-it --data /home/ubuntu/data/triviaqa/train.parquet --samples 100 --chat-template --consistency-samples 1 --max-new-tokens 64 --gen-ba  Loading google/medgemma-2-E4B-it... done
+  Faithful:  29 samples → /home/ubuntu/results/medgemma2_triviaqa_gate100.faithful.responses.jsonl
+  Hallucinatory:  71 samples → /home/ubuntu/results/medgemma2_triviaqa_gate100.hallucinatory.responses.jsonl
+  Balanced: 29 faithful + 29 hallucinatory = 58 total
+  Consistent:  58 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 42  |  Features: 430,080  |  Mode: H-Neuron (dual-span)
+[hprobes] Valid: 58  |  Accuracy: 0.500
+[hprobes] H-Neurons: 0  |  Ratio: 0.000‰
+ done
+  H-Neurons:   0  (0.000‰ of all features)
+  Accuracy:    0.500
+  Layers:      {}
+
+  Scoring...
+  AUROC:           0.833
+  Random baseline: n/a
+  AUROC gap:       n/a
+  Balanced acc:    0.500
+
+  Causal validation: no H-Neurons found
+
+  Saved → /home/ubuntu/results/medgemma2_triviaqa_gate100.json  +  medgemma2_triviaqa_gate100.pkl
+|█████▌    | 1156/2076 [00:02<00:02, 459.70it/s]Loading weights:  62%|██████▏   | 1287/2076 [00:02<00:01, 456.63it/s]Loading weights:  67%|██████▋   | 1387/2076 [00:02<00:01, 451.42it/s]Loading weights:  75%|███████▍  | 1551/2076 [00:02<00:00, 581.39it/s]Loading weights:  88%|████████▊ | 1822/2076 [00:02<00:00, 869.16it/s]Loading weights:  98%|█████████▊| 2041/2076 [00:02<00:00, 1078.64it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 719.27it/s] 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1023.09it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1221.58it/s]
+ done
+Consistency filtering:   0%|          | 0/7 [00:00<?, ?it/s]Consistency filtering:  14%|█▍        | 1/7 [00:06<00:36,  6.05s/it]Consistency filtering:  29%|██▊       | 2/7 [00:11<00:28,  5.61s/it]Consistency filtering:  43%|████▎     | 3/7 [00:16<00:21,  5.48s/it]Consistency filtering:  57%|█████▋    | 4/7 [00:22<00:16,  5.42s/it]Consistency filtering:  71%|███████▏  | 5/7 [00:27<00:10,  5.39s/it]Consistency filtering:  86%|████████▌ | 6/7 [00:32<00:05,  5.33s/it]Consistency filtering: 100%|██████████| 7/7 [00:37<00:00,  5.24s/it]Consistency filtering: 100%|██████████| 7/7 [00:37<00:00,  5.37s/it]
+  Faithful:  29 samples → /home/ubuntu/results/medgemma2_triviaqa_gate100.faithful.responses.jsonl
+  Hallucinatory:  71 samples → /home/ubuntu/results/medgemma2_triviaqa_gate100.hallucinatory.responses.jsonl
+  Balanced: 29 faithful + 29 hallucinatory = 58 total
+  Consistent:  58 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 42  |  Features: 430,080  |  Mode: H-Neuron (dual-span)
+CETT extraction (responses):   0%|          | 0/58 [00:00<?, ?it/s]CETT extraction (responses):  55%|█████▌    | 32/58 [00:01<00:00, 30.25it/s]CETT extraction (responses): 100%|██████████| 58/58 [00:01<00:00, 53.54it/s]
+[hprobes] Valid: 58  |  Accuracy: 0.500
+[hprobes] H-Neurons: 0  |  Ratio: 0.000‰
+ done
+  H-Neurons:   0  (0.000‰ of all features)
+  Accuracy:    0.500
+  Layers:      {}
+
+  Scoring...
+  AUROC:           0.833
+  Random baseline: n/a
+  AUROC gap:       n/a
+  Balanced acc:    0.500
+
+  Causal validation: no H-Neurons found
+
+  Saved → /home/ubuntu/results/medgemma2_triviaqa_gate100.json  +  medgemma2_triviaqa_gate100.pkl
+────────────────────────────────────────────────────────────────────
+

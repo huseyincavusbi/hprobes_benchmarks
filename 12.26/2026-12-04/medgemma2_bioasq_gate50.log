@@ -1,0 +1,48 @@
+
+hprobes v0.13.0  |  model: google/medgemma-2-E4B-it  |  samples: 50
+────────────────────────────────────────────────────────────────────
+  Command:     hprobes run --model google/medgemma-2-E4B-it --data /home/ubuntu/data/bioasq/train.parquet --samples 50 --chat-template --consistency-samples 1 --max-new-tokens 64 --gen  Loading google/medgemma-2-E4B-it... done
+  Faithful:  48 samples → /home/ubuntu/results/medgemma2_bioasq_gate50.faithful.responses.jsonl
+  Hallucinatory:  2 samples → /home/ubuntu/results/medgemma2_bioasq_gate50.hallucinatory.responses.jsonl
+  Balanced: 2 faithful + 2 hallucinatory = 4 total
+  Consistent:  4 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 42  |  Features: 430,080  |  Mode: H-Neuron (dual-span)
+[hprobes] Valid: 4  |  Accuracy: 0.500
+onfigs; code that assumes a homogeneous model may use the global value incorrectly.
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 392/2076 [00:00<00:00, 3887.68it/s]Loading weights:  38%|███▊      | 781/2076 [00:01<00:02, 608.05it/s] Loading weights:  46%|████▋     | 964/2076 [00:01<00:01, 624.43it/s]Loading weights:  53%|█████▎    | 1094/2076 [00:01<00:01, 642.73it/s]Loading weights:  58%|█████▊    | 1201/2076 [00:01<00:01, 634.48it/s]Loading weights:  62%|██████▏   | 1292/2076 [00:01<00:01, 620.04it/s]Loading weights:  66%|██████▌   | 1371/2076 [00:02<00:01, 618.46it/s]Loading weights:  71%|███████▏  | 1484/2076 [00:02<00:00, 711.90it/s]Loading weights:  91%|█████████ | 1889/2076 [00:02<00:00, 1400.98it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 906.42it/s] 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 984.84it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1131.38it/s]
+ done
+Consistency filtering:   0%|          | 0/4 [00:00<?, ?it/s]Consistency filtering:  25%|██▌       | 1/4 [00:06<00:18,  6.03s/it]Consistency filtering:  50%|█████     | 2/4 [00:11<00:11,  5.54s/it]Consistency filtering:  75%|███████▌  | 3/4 [00:16<00:05,  5.40s/it]Consistency filtering: 100%|██████████| 4/4 [00:21<00:00,  5.28s/it]Consistency filtering: 100%|██████████| 4/4 [00:21<00:00,  5.39s/it]
+  Faithful:  48 samples → /home/ubuntu/results/medgemma2_bioasq_gate50.faithful.responses.jsonl
+  Hallucinatory:  2 samples → /home/ubuntu/results/medgemma2_bioasq_gate50.hallucinatory.responses.jsonl
+  Balanced: 2 faithful + 2 hallucinatory = 4 total
+  Consistent:  4 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 42  |  Features: 430,080  |  Mode: H-Neuron (dual-span)
+CETT extraction (responses):   0%|          | 0/4 [00:00<?, ?it/s]CETT extraction (responses): 100%|██████████| 4/4 [00:00<00:00, 650.23it/s]
+[hprobes] Valid: 4  |  Accuracy: 0.500
+Traceback (most recent call last):
+  File "/home/ubuntu/hprobes-venv/bin/hprobes", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/ubuntu/src/hprobes/src/hprobes/cli.py", line 2364, in main
+    cmd_run(args)
+  File "/home/ubuntu/src/hprobes/src/hprobes/cli.py", line 869, in cmd_run
+    probe.fit_from_responses(
+  File "/home/ubuntu/src/hprobes/src/hprobes/probe.py", line 2226, in fit_from_responses
+    return self.fit_on_response_features(artifact)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/src/hprobes/src/hprobes/probe.py", line 1505, in fit_on_response_features
+    train_s, val_s = train_test_split(
+                     ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/hprobes-venv/lib/python3.12/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/hprobes-venv/lib/python3.12/site-packages/sklearn/model_selection/_split.py", line 2968, in train_test_split
+    train, test = next(cv.split(X=arrays[0], y=stratify))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/hprobes-venv/lib/python3.12/site-packages/sklearn/model_selection/_split.py", line 1935, in split
+    for train, test in self._iter_indices(X, y, groups):
+  File "/home/ubuntu/hprobes-venv/lib/python3.12/site-packages/sklearn/model_selection/_split.py", line 2367, in _iter_indices
+    raise ValueError(
+ValueError: The test_size = 1 should be greater or equal to the number of classes = 2

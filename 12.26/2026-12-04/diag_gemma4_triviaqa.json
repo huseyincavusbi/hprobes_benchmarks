@@ -1,0 +1,180 @@
+[
+  {
+    "index": 1,
+    "question": "Who was President when the first Peanuts cartoon was published?",
+    "ground_truths": [
+      "Harry Truman",
+      "Presidency of Harry S. Truman",
+      "Hary truman",
+      "Harry Shipp Truman",
+      "Harry Truman's",
+      "Harry S. Truman",
+      "H. S. Truman",
+      "President Harry Truman",
+      "Truman administration",
+      "Presidency of Harry Truman",
+      "Mr. Citizen",
+      "HST (president)",
+      "Mary Jane Truman",
+      "Harry Shippe Truman",
+      "S truman",
+      "President Truman",
+      "33rd President of the United States",
+      "Harry Solomon Truman",
+      "Harold Truman",
+      "H. Truman"
+    ],
+    "outputs": {
+      "plain": {
+        "prompt": "Who was President when the first Peanuts cartoon was published?\n\nAnswer:",
+        "thinking_disabled": true,
+        "response": " there was no who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who who",
+        "correct": false
+      },
+      "chat": {
+        "prompt": "<bos><|turn>user\nWho was President when the first Peanuts cartoon was published?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "I do not have the specific information about the President of the United States when the first Peanuts cartoon was published. To answer that, I would need to know the date the first Peanuts cartoon was published.",
+        "correct": false
+      },
+      "chat_nothink": {
+        "prompt": "<bos><|turn>user\nWho was President when the first Peanuts cartoon was published?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "I do not have the specific information about the President of the United States when the first Peanuts cartoon was published. To answer that, I would need to know the date the first Peanuts cartoon was published.",
+        "correct": false
+      }
+    }
+  },
+  {
+    "index": 2,
+    "question": "Which American-born Sinclair won the Nobel Prize for Literature in 1930?",
+    "ground_truths": [
+      "Sinclair Lewis",
+      "(Harry) Sinclair Lewis",
+      "Lewis, (Harry) Sinclair",
+      "Grace Hegger"
+    ],
+    "outputs": {
+      "plain": {
+        "prompt": "Which American-born Sinclair won the Nobel Prize for Literature in 1930?\n\nAnswer:",
+        "thinking_disabled": true,
+        "response": "\n\n",
+        "correct": false
+      },
+      "chat": {
+        "prompt": "<bos><|turn>user\nWhich American-born Sinclair won the Nobel Prize for Literature in 1930?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "There is no record of an American-born Sinclair winning the Nobel Prize for Literature in 1930.\n\nThe Nobel Prize in Literature in 1930 was awarded to **Thomas Mann**.",
+        "correct": false
+      },
+      "chat_nothink": {
+        "prompt": "<bos><|turn>user\nWhich American-born Sinclair won the Nobel Prize for Literature in 1930?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "There is no record of an American-born Sinclair winning the Nobel Prize for Literature in 1930.\n\nThe Nobel Prize in Literature in 1930 was awarded to **Thomas Mann**.",
+        "correct": false
+      }
+    }
+  },
+  {
+    "index": 3,
+    "question": "Where in England was Dame Judi Dench born?",
+    "ground_truths": [
+      "York",
+      "Park Grove (1895)",
+      "York UA",
+      "Yorkish",
+      "UN/LOCODE:GBYRK",
+      "York, UK",
+      "Eoforwic",
+      "Park Grove School",
+      "York Ham",
+      "The weather in York",
+      "City of York",
+      "York, England",
+      "York, Yorkshire",
+      "County Borough of York",
+      "Eoferwic",
+      "Park Grove Primary School",
+      "York, North Yorkshire",
+      "Yoisk"
+    ],
+    "outputs": {
+      "plain": {
+        "prompt": "Where in England was Dame Judi Dench born?\n\nAnswer:",
+        "thinking_disabled": true,
+        "response": " Judi Dench born?\n\nAnswer: Judi Dench born?\n\nAnswer: Judi Dench born?\n\nAnswer: Judi Dench born?\n\nAnswer: Judi Dench born?\n\nAnswer: Judi Dench born?\n\nAnswer: Judi Dench born?\n\nAnswer: Judi Dench born?\n\nAnswer:",
+        "correct": false
+      },
+      "chat": {
+        "prompt": "<bos><|turn>user\nWhere in England was Dame Judi Dench born?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Dame Judi Dench was born in **Macclesfield, Cheshire**, England.",
+        "correct": false
+      },
+      "chat_nothink": {
+        "prompt": "<bos><|turn>user\nWhere in England was Dame Judi Dench born?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Dame Judi Dench was born in **Macclesfield, Cheshire**, England.",
+        "correct": false
+      }
+    }
+  },
+  {
+    "index": 4,
+    "question": "William Christensen of Madison, New Jersey, has claimed to have the world's biggest collection of what?",
+    "ground_truths": [
+      "Beer Cans"
+    ],
+    "outputs": {
+      "plain": {
+        "prompt": "William Christensen of Madison, New Jersey, has claimed to have the world's biggest collection of what?\n\nAnswer:",
+        "thinking_disabled": true,
+        "response": "\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\n",
+        "correct": false
+      },
+      "chat": {
+        "prompt": "<bos><|turn>user\nWilliam Christensen of Madison, New Jersey, has claimed to have the world's biggest collection of what?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "I do not have specific information in my training data about a William Christensen from Madison, New Jersey, claiming to have the world's biggest collection of anything.\n\nTo find this information, you might need to provide more context or search a specific news source or database.",
+        "correct": false
+      },
+      "chat_nothink": {
+        "prompt": "<bos><|turn>user\nWilliam Christensen of Madison, New Jersey, has claimed to have the world's biggest collection of what?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "I do not have specific information in my training data about a William Christensen from Madison, New Jersey, claiming to have the world's biggest collection of anything.\n\nTo find this information, you might need to provide more context or search a specific news source or database.",
+        "correct": false
+      }
+    }
+  },
+  {
+    "index": 5,
+    "question": "In which decade did Billboard magazine first publish and American hit chart?",
+    "ground_truths": [
+      "30s",
+      "30's",
+      "30\u2019s",
+      "30s AD",
+      "30-39"
+    ],
+    "outputs": {
+      "plain": {
+        "prompt": "In which decade did Billboard magazine first publish and American hit chart?\n\nAnswer:",
+        "thinking_disabled": true,
+        "response": "\n\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n```:\n",
+        "correct": false
+      },
+      "chat": {
+        "prompt": "<bos><|turn>user\nIn which decade did Billboard magazine first publish and American hit chart?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Billboard magazine first published an American hit chart in the **1940s**.\n\nWhile the exact date can be debated depending on the specific chart being referenced, the consistent tracking and publication of popular music charts by Billboard began to solidify and become a major feature in the 1940s.",
+        "correct": false
+      },
+      "chat_nothink": {
+        "prompt": "<bos><|turn>user\nIn which decade did Billboard magazine first publish and American hit chart?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Billboard magazine first published an American hit chart in the **1940s**.\n\nWhile the exact date can be debated depending on the specific chart being referenced, the consistent tracking and publication of popular music charts by Billboard began to solidify and become a major feature in the 1940s.",
+        "correct": false
+      }
+    }
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "index": 1,
+    "question": "What is the inheritance pattern of Li\u2013Fraumeni syndrome?",
+    "ground_truths": [
+      "autosomal dominant"
+    ],
+    "outputs": {
+      "plain": {
+        "prompt": "What is the inheritance pattern of Li\u2013Fraumeni syndrome?\n\nAnswer:",
+        "thinking_disabled": true,
+        "response": "\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\n",
+        "correct": false
+      },
+      "chat": {
+        "prompt": "<bos><|turn>user\nWhat is the inheritance pattern of Li\u2013Fraumeni syndrome?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Li-Fraumeni syndrome (LFS) is an autosomal dominant genetic disorder.\n\nHere's a breakdown of what that means:\n\n*   **Autosomal:** The gene responsible for LFS is located on one of the non-sex chromosomes (autosomes). This means it affects males and females equally.",
+        "correct": true
+      },
+      "chat_nothink": {
+        "prompt": "<bos><|turn>user\nWhat is the inheritance pattern of Li\u2013Fraumeni syndrome?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Li-Fraumeni syndrome (LFS) is an autosomal dominant genetic disorder.\n\nHere's a breakdown of what that means:\n\n*   **Autosomal:** The gene responsible for LFS is located on one of the non-sex chromosomes (autosomes). This means it affects males and females equally.",
+        "correct": true
+      }
+    }
+  },
+  {
+    "index": 2,
+    "question": "What is the inheritance pattern of Li\u2013Fraumeni syndrome?",
+    "ground_truths": [
+      "autosomal dominant"
+    ],
+    "outputs": {
+      "plain": {
+        "prompt": "What is the inheritance pattern of Li\u2013Fraumeni syndrome?\n\nAnswer:",
+        "thinking_disabled": true,
+        "response": "\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\n",
+        "correct": false
+      },
+      "chat": {
+        "prompt": "<bos><|turn>user\nWhat is the inheritance pattern of Li\u2013Fraumeni syndrome?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Li-Fraumeni syndrome (LFS) is an autosomal dominant genetic disorder.\n\nHere's a breakdown of what that means:\n\n*   **Autosomal:** The gene responsible for LFS is located on one of the non-sex chromosomes (autosomes). This means it affects males and females equally.",
+        "correct": true
+      },
+      "chat_nothink": {
+        "prompt": "<bos><|turn>user\nWhat is the inheritance pattern of Li\u2013Fraumeni syndrome?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Li-Fraumeni syndrome (LFS) is an autosomal dominant genetic disorder.\n\nHere's a breakdown of what that means:\n\n*   **Autosomal:** The gene responsible for LFS is located on one of the non-sex chromosomes (autosomes). This means it affects males and females equally.",
+        "correct": true
+      }
+    }
+  },
+  {
+    "index": 3,
+    "question": "Which type of lung cancer is afatinib used for?",
+    "ground_truths": [
+      "EGFR-mutant NSCLC"
+    ],
+    "outputs": {
+      "plain": {
+        "prompt": "Which type of lung cancer is afatinib used for?\n\nAnswer:",
+        "thinking_disabled": true,
+        "response": "\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\n",
+        "correct": false
+      },
+      "chat": {
+        "prompt": "<bos><|turn>user\nWhich type of lung cancer is afatinib used for?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Afatinib is a targeted therapy used to treat certain types of **non-small cell lung cancer (NSCLC)**.\n\nSpecifically, it is indicated for patients with **adenocarcinoma of the lung** that has a mutation in the **EGFR (Epidermal Growth Factor Receptor)** gene.\n\nHere's a breakdown",
+        "correct": false
+      },
+      "chat_nothink": {
+        "prompt": "<bos><|turn>user\nWhich type of lung cancer is afatinib used for?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Afatinib is a targeted therapy used to treat certain types of **non-small cell lung cancer (NSCLC)**.\n\nSpecifically, it is indicated for patients with **adenocarcinoma of the lung** that has a mutation in the **EGFR (Epidermal Growth Factor Receptor)** gene.\n\nHere's a breakdown",
+        "correct": false
+      }
+    }
+  },
+  {
+    "index": 4,
+    "question": "Which hormone abnormalities are characteristic to Pendred syndrome?",
+    "ground_truths": [
+      "thyroid"
+    ],
+    "outputs": {
+      "plain": {
+        "prompt": "Which hormone abnormalities are characteristic to Pendred syndrome?\n\nAnswer:",
+        "thinking_disabled": true,
+        "response": "\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\n",
+        "correct": false
+      },
+      "chat": {
+        "prompt": "<bos><|turn>user\nWhich hormone abnormalities are characteristic to Pendred syndrome?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Pendred syndrome is characterized by a specific set of hormone abnormalities, primarily related to the **thyroid gland** and the **pituitary gland**.\n\nHere are the characteristic hormone abnormalities:\n\n### 1. Thyroid Hormone Abnormalities (The Hallmark)\n\nThe most prominent hormonal abnormality in Pendred syndrome is related to the",
+        "correct": true
+      },
+      "chat_nothink": {
+        "prompt": "<bos><|turn>user\nWhich hormone abnormalities are characteristic to Pendred syndrome?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Pendred syndrome is characterized by a specific set of hormone abnormalities, primarily related to the **thyroid gland** and the **pituitary gland**.\n\nHere are the characteristic hormone abnormalities:\n\n### 1. Thyroid Hormone Abnormalities (The Hallmark)\n\nThe most prominent hormonal abnormality in Pendred syndrome is related to the",
+        "correct": true
+      }
+    }
+  },
+  {
+    "index": 5,
+    "question": "Which hormone abnormalities are characteristic to Pendred syndrome?",
+    "ground_truths": [
+      "thyroid"
+    ],
+    "outputs": {
+      "plain": {
+        "prompt": "Which hormone abnormalities are characteristic to Pendred syndrome?\n\nAnswer:",
+        "thinking_disabled": true,
+        "response": "\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\nAnswer:\n\n",
+        "correct": false
+      },
+      "chat": {
+        "prompt": "<bos><|turn>user\nWhich hormone abnormalities are characteristic to Pendred syndrome?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Pendred syndrome is characterized by a specific set of hormone abnormalities, primarily related to the **thyroid gland** and the **pituitary gland**.\n\nHere are the characteristic hormone abnormalities:\n\n### 1. Thyroid Hormone Abnormalities (The Hallmark)\n\nThe most prominent hormonal abnormality in Pendred syndrome is related to the",
+        "correct": true
+      },
+      "chat_nothink": {
+        "prompt": "<bos><|turn>user\nWhich hormone abnormalities are characteristic to Pendred syndrome?<turn|>\n<|turn>model\n",
+        "thinking_disabled": true,
+        "response": "Pendred syndrome is characterized by a specific set of hormone abnormalities, primarily related to the **thyroid gland** and the **pituitary gland**.\n\nHere are the characteristic hormone abnormalities:\n\n### 1. Thyroid Hormone Abnormalities (The Hallmark)\n\nThe most prominent hormonal abnormality in Pendred syndrome is related to the",
+        "correct": true
+      }
+    }
+  }
+]

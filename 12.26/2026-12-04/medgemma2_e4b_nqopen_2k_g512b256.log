@@ -1,0 +1,59 @@
+
+hprobes v0.13.0  |  model: google/medgemma-2-E4B-it  |  samples: 2000
+────────────────────────────────────────────────────────────────────
+  Command:     hprobes run --model google/medgemma-2-E4B-it --data /home/ubuntu/data/nq_open/train.parquet --samples 2000 --chat-template --consistency-samples 1 --max-new-tokens 64 --gen-batch-size 512 --batch-size 256  Loading google/medgemma-2-E4B-it... done
+  Faithful:  417 samples → /home/ubuntu/results/medgemma2_e4b_nqopen_2k_g512b256.faithful.responses.jsonl
+  Hallucinatory:  1583 samples → /home/ubuntu/results/medgemma2_e4b_nqopen_2k_g512b256.hallucinatory.responses.jsonl
+  Balanced: 417 faithful + 417 hallucinatory = 834 total
+  Consistent:  834 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 42  |  Features: 430,080  |  Mode: H-Neuron (dual-span)
+[hprobes] Skipped: 768
+[hprobes] Valid: 66  |  Accuracy: 0.470
+[hprobes] H-Neurons: 0  |  Ratio: 0.000‰
+ done
+  H-Neurons:   0  (0.000‰ of all features)
+  Accuracy:    0.470
+  Layers:      {}
+
+  Scoring...
+  AUROC:           0.510
+  Random baseline: n/a
+  AUROC gap:       n/a
+  Balanced acc:    0.500
+
+  Causal validation: no H-Neurons found
+
+  Saved → /home/ubuntu/results/medgemma2_e4b_nqopen_2k_g512b256.json  +  medgemma2_e4b_nqopen_2k_g512b256.pkl
+g weights:  40%|████      | 838/2076 [00:02<00:06, 180.38it/s] Loading weights:  45%|████▌     | 938/2076 [00:03<00:06, 179.49it/s]Loading weights:  49%|████▊     | 1010/2076 [00:03<00:05, 209.20it/s]Loading weights:  52%|█████▏    | 1079/2076 [00:03<00:04, 205.70it/s]Loading weights:  55%|█████▍    | 1133/2076 [00:04<00:05, 184.50it/s]Loading weights:  57%|█████▋    | 1174/2076 [00:04<00:05, 178.99it/s]Loading weights:  58%|█████▊    | 1207/2076 [00:04<00:04, 173.85it/s]Loading weights:  59%|█████▉    | 1235/2076 [00:04<00:05, 166.07it/s]Loading weights:  61%|██████    | 1259/2076 [00:05<00:05, 151.86it/s]Loading weights:  62%|██████▏   | 1279/2076 [00:05<00:05, 145.43it/s]Loading weights:  62%|██████▏   | 1297/2076 [00:05<00:05, 144.04it/s]Loading weights:  63%|██████▎   | 1314/2076 [00:05<00:05, 147.43it/s]Loading weights:  64%|██████▍   | 1331/2076 [00:05<00:05, 144.15it/s]Loading weights:  65%|██████▍   | 1348/2076 [00:05<00:05, 141.59it/s]Loading weights:  66%|██████▌   | 1363/2076 [00:05<00:05, 122.35it/s]Loading weights:  66%|██████▋   | 1378/2076 [00:06<00:05, 126.12it/s]Loading weights:  67%|██████▋   | 1392/2076 [00:06<00:05, 128.27it/s]Loading weights:  68%|██████▊   | 1407/2076 [00:06<00:05, 133.40it/s]Loading weights:  73%|███████▎  | 1510/2076 [00:06<00:01, 365.15it/s]Loading weights:  90%|█████████ | 1869/2076 [00:06<00:00, 1231.73it/s]Loading weights: 100%|██████████| 2076/2076 [00:06<00:00, 317.19it/s] 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1068.51it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1173.52it/s]
+ done
+Consistency filtering:   0%|          | 0/4 [00:00<?, ?it/s]Consistency filtering:  25%|██▌       | 1/4 [00:14<00:43, 14.53s/it]Consistency filtering:  50%|█████     | 2/4 [00:28<00:28, 14.33s/it]Consistency filtering:  75%|███████▌  | 3/4 [00:42<00:14, 14.16s/it]Consistency filtering: 100%|██████████| 4/4 [00:55<00:00, 13.76s/it]Consistency filtering: 100%|██████████| 4/4 [00:55<00:00, 13.96s/it]
+  Faithful:  417 samples → /home/ubuntu/results/medgemma2_e4b_nqopen_2k_g512b256.faithful.responses.jsonl
+  Hallucinatory:  1583 samples → /home/ubuntu/results/medgemma2_e4b_nqopen_2k_g512b256.hallucinatory.responses.jsonl
+  Balanced: 417 faithful + 417 hallucinatory = 834 total
+  Consistent:  834 samples after filtering
+  Fitting (l1_C=1.0)...[hprobes] Layers: 42  |  Features: 430,080  |  Mode: H-Neuron (dual-span)
+CETT extraction (responses):   0%|          | 0/834 [00:00<?, ?it/s]CETT extraction (responses):  12%|█▏        | 104/834 [00:00<00:00, 1038.47it/s]CETT extraction (responses):  25%|██▌       | 211/834 [00:00<00:00, 1053.21it/s]WARNING:root:Error: CUDA out of memory. Tried to allocate 11.88 GiB. GPU 0 has a total capacity of 47.41 GiB of which 4.31 GiB is free. Including non-PyTorch memory, this process has 43.09 GiB memory in use. Of the allocated memory 40.60 GiB is allocated by PyTorch, and 2.18 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+CETT extraction (responses):  38%|███▊      | 317/834 [00:03<00:07, 71.10it/s]  CETT extraction (responses):  51%|█████     | 425/834 [00:03<00:03, 113.42it/s]WARNING:root:Error: CUDA out of memory. Tried to allocate 12.12 GiB. GPU 0 has a total capacity of 47.41 GiB of which 4.27 GiB is free. Including non-PyTorch memory, this process has 43.13 GiB memory in use. Of the allocated memory 41.14 GiB is allocated by PyTorch, and 1.68 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+CETT extraction (responses):  61%|██████▏   | 512/834 [00:06<00:05, 56.05it/s] CETT extraction (responses):  74%|███████▍  | 616/834 [00:06<00:02, 83.77it/s]CETT extraction (responses):  87%|████████▋ | 723/834 [00:06<00:00, 121.89it/s]WARNING:root:Error: CUDA out of memory. Tried to allocate 12.25 GiB. GPU 0 has a total capacity of 47.41 GiB of which 2.98 GiB is free. Including non-PyTorch memory, this process has 44.42 GiB memory in use. Of the allocated memory 41.38 GiB is allocated by PyTorch, and 2.73 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+CETT extraction (responses):  97%|█████████▋| 805/834 [00:10<00:00, 59.54it/s] CETT extraction (responses): 100%|██████████| 834/834 [00:10<00:00, 81.74it/s]
+[hprobes] Skipped: 768
+[hprobes] Valid: 66  |  Accuracy: 0.470
+[hprobes] H-Neurons: 0  |  Ratio: 0.000‰
+ done
+  H-Neurons:   0  (0.000‰ of all features)
+  Accuracy:    0.470
+  Layers:      {}
+
+  Scoring...
+  AUROC:           0.510
+  Random baseline: n/a
+  AUROC gap:       n/a
+  Balanced acc:    0.500
+
+  Causal validation: no H-Neurons found
+
+  Saved → /home/ubuntu/results/medgemma2_e4b_nqopen_2k_g512b256.json  +  medgemma2_e4b_nqopen_2k_g512b256.pkl
+────────────────────────────────────────────────────────────────────
+
